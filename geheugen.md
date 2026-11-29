@@ -93,19 +93,10 @@ De podcast ging op 27 oktober 2026 over van de Amerikaanse tussentijdse verkiezi
 - CoreWeave Q3 3,66 mld (+168%), verlies 709 mln, circa 9 mld vooruitbetalingen; Bowman (Fed): kans koerscorrectie, AI-bouw circa kwart inflatie boven doel.
 - Nvidia: Huang trad 12 nov af (Kress tijdelijk, Harvey Jones voorzitter); United blokkeert boekende agenten; TSMC 500 mln in OpenAI.
 
-## 2026-11-14
-- Thema zaterdag (maatschappij en veiligheid), invalshoek: AI in vitale infrastructuur, FAA-hulpmiddel SMART en landelijke vliegstop VS 13 nov.
-- Vliegstop 13 nov: communicatie-uitval alle 22 regionale verkeersleidingscentra (FAA); circa 3.100 vliegtuigen in de lucht mochten landen (IVN); eerste landelijke stop sinds jan 2023; later opgeheven.
-- SMART (Air Space Intelligence, contract 875 mln dollar/12 jaar; niet genoemd): circa 200 databronnen, routevoorstellen, mensen beslissen; uitgerold naar alle 22 centra op 10 nov; FAA-claim 180 vluchten omgeleid sinds sept, circa 10 min winst.
-- Mullin (DHS): onderzoek of SMART rol speelde, voorlopig telecomstoring; Air Space Intelligence ontkent verband; geen verband aangetoond.
-- Ruim twintig Congresleden vroegen 9 okt om pauze uitrol; vakbond verkeersleiders niet betrokken bij ontwerp. Standpunten: ontlasten verouderd systeem vs stapsgewijs invoeren vitale infrastructuur. Nog niet genoemd: Duffy "not outsourcing aviation to AI", Delta/American steunen.
-- Grote plaatje: na vertrek Huang groeiende consensus Congres strengere chipexport (Speaker Johnson, Reuters); minstens vier wetsvoorstellen, defensiewet; Huang getuigt vóór Thanksgiving; Lutnick 10 dec Senaatscommissie.
-- Reuters: Chinese datacenterprojecten ruim 3 mld dollar (23 mld yuan) rond verboden Nvidia-chips, 150+ documenten, niet gelinkt aan zaak-Huang. China: voorwendsel technologische blokkade. Cheung (Jamestown): kijk naar eindgebruiker rekenkracht. Nog niet genoemd: Bessent over Megaspeed niet op zwarte lijst; Witte Huis overweegt vertrek Lutnick; IDC Nvidia 34% Chinese leveringen H1.
-- Gemini 4 Hydrogen (Google, 12 nov): sneller/goedkoper model programmeren en agenten; Artificial Analysis index 51 vs 50 Argon; $1,50/$7,50 per miljoen tokens, duurder dan kleinste concurrenten.
-- RAND (12 nov): tieners AI voor huiswerk 2025 beide 39%, voorjaar 2026 57% (hoog inkomen) vs 43% (laag); rijkere ouders moedigen vaker aan (67 vs 45%); Schwartz: ouders even belangrijk als scholen.
-- Zuid-Korea: Nvidia bevestigt levering 260.000 GPU's voor Koreaanse datacenters.
-- Aangekondigd: uitkomst onderzoek vliegstop (rol SMART); Huang-verhoor Congres; Lutnick 10 dec; Nvidia-cijfers 17 nov. Volgende keer alleen uitkomst bespreken.
-- Nog niet behandeld: AMD Instinct MI400-serie; Cerebras Q3 (OpenAI-capaciteit achter op schema); Claude for Manufacturing; Thinking Machines Inkling 2 Small op Cloudflare; Amazon Alexa for Shopping; Baidu Tianchi 1024; DeepSeek API-gereedschappen; Brockman bij Sheinbaum.
+## 2026-11-14 (samengevat)
+- Thema: AI in vitale infrastructuur, FAA-hulpmiddel SMART (Air Space Intelligence, 22 centra) en landelijke vliegstop VS 13 nov (communicatie-uitval, geen verband SMART aangetoond; alleen uitkomst onderzoek bespreken).
+- Na vertrek Huang consensus Congres strengere chipexport; Reuters: Chinese datacenterprojecten ruim 3 mld rond verboden Nvidia-chips.
+- Gemini 4 Hydrogen ($1,50/$7,50); RAND tieners AI-huiswerk (57% hoog vs 43% laag inkomen); Nvidia 260.000 GPU's Zuid-Korea.
 
 ## 2026-11-15
 - Thema zondag (Nederland en Europa), invalshoek: eerste EU-leiderstop over AI (Dublin, 13 nov) zonder premier Jetten en zonder nieuw geld.
@@ -277,3 +268,13 @@ De podcast ging op 27 oktober 2026 over van de Amerikaanse tussentijdse verkiezi
 - Canada +700 mln CAD AI Compute Access Fund (totaal 1 mld), tot 80% kosten bij Canadese aanbieders.
 - Aangekondigd: Taiwan referendum kernenergie za 28 nov (deels om stroom chipfabrieken). Volgende keer alleen uitkomst bespreken.
 - Nog niet behandeld: Amodei weerspreekt Axios over overdragen vrije wil aan AI (Yahoo); OpenAI Private Inference-test; Anthropic Enterprise Frontier Safeguards beta; Scott Aaronson over verborgen cryptografische ontdekkingen; Moody's Nvidia; Qwen-Audio-3.1; Devon Energy AI-toezicht Permian; Hugging Face llama.cpp AMD-dashboard.
+
+## 2026-11-29
+- Thema zondag (Nederland en Europa), invalshoek: Amerikaanse MATCH Act en ASML, Nederlands verzet. Vermeld: podcast gemaakt met Claude.
+- MATCH Act (tweepartijen, Congres): bondgenoten (NL, Japan) moeten strengere exportregels China invoeren, anders legt VS zelf beperkingen op aan hun chipmachines; mogelijk ook onderhoud/reparatie ASML-machines in China (analyses); China circa vijfde omzet ASML.
+- Gekoppeld aan VS-defensiebegroting, stemming rond half december; kabinet wil het loskoppelen. Volgende keer alleen uitkomst stemming bespreken.
+- Sjoerdsma (Tweede Kamer, do 26 nov): "Nederland laat zich niet vertellen wat het moet doen", veel te ver, dubbele standaard (VS laat AI-chips naar China); brede Kamersteun. Jetten (vr 27 nov, Reuters/ANP): disproportioneel; bespreekt met Trump op G20 Miami 14-15 dec; Nvidia-affaire deed Congres omslaan; samen met Commissie/Frankrijk/Duitsland, Europa overweegt tegenmaatregelen; te strenge beperking spoort China aan. Nog niet genoemd: Berendsen in Beijing 25 nov, Sjoerdsma geen Chinese vergelding verwacht, circa 343-350 immersie-DUV-machines in China (schattingen), Fouquet-waarschuwing, EU-handelsministers 30 nov over tarieven.
+- Grote plaatje: Guardian (28 nov): Scott Aaronson "vrijwel zeker" uit meerdere bronnen dat AI-labs op cryptografische "bombshells" zitten, inhoud onzeker; geen kraak bevestigd; OpenAI/Anthropic geen publieke reactie; Woodward (Surrey): wees voorbereid, niet binnen een week; Murdoch (UCL): overstap nieuwe versleuteling rond 2032 waarschijnlijk niet gehaald. Nog niet genoemd: Bailey (BoE) over quantum op achtergrond, Ethereum Foundation, Nature kon RSA-claim niet verifiëren.
+- Taiwan-referendum kernenergie (uitkomst, za 28 nov): volgens voorlopige CNA-uitslag aangenomen, ruim 5,04 mln ja net boven drempel circa 5 mln (kwart kiezers); regering respecteert, voorzichtig; geen automatische herstart. Nog niet genoemd: nee circa 3,17 mln, opkomst, CEC-bevestiging.
+- OpenAI tegenclaim tegen Apple (27 nov, federale rechtbank Californië; Apple-zaak sinds juli): diefstal ontwerpen, druk op gezamenlijke toeleveranciers; beschuldigingen. Nog niet genoemd: twaalf claims, "Employee X", 400 Apple-medewerkers naar OpenAI, Charles River Associates.
+- Nog niet behandeld: Anthropic-aandeel 27 nov slot 91,88 (+11%) terug boven 83 (Unite AI); Britse restaurants terug naar telefoon door boekingsagenten o.a. Muse (Guardian); DeepSeek liet Concordia AI controleverlies V4 Pro toetsen (SCMP); Anthropic-verklaring Claude niet getraind om werk te saboteren (Arbus); DeepMind "Humanity's First Exam"; Tao "Big Math"; SAP-lek GitHub (Der Spiegel); Microsoft Azure eerste AMD Helios-rek; TrueLayer eerste agentbetaling VK (FCA-sandbox); DeepL Aure v2; Sber GigaChat 4; Google Workspace-agentregels kritiek; LA-schooldistrict blokkeert Google AI-zoekfuncties; Neuralink FDA pivotal study.

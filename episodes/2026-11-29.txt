@@ -1,0 +1,30 @@
+title: Washington wil ASML aan banden, en geruchten over gekraakte codes
+summary: Het kabinet verzet zich tegen een Amerikaans wetsvoorstel dat ASML-machines in China stil kan leggen, onderzoekers vermoeden dat AI-labs geheime doorbraken in versleuteling hebben, en Taiwan stemt voor kernenergie.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is zondag negenentwintig november tweeduizend zesentwintig. Vandaag: waarom het kabinet zich schrap zet tegen een Amerikaans wetsvoorstel over ASML, en de vraag of AI-labs stilletjes de wiskunde achter onze versleuteling hebben ingehaald.
+
+Eerst het grote plaatje. Versleuteling is het slot op bijna alles wat we digitaal doen: bankbetalingen, berichten tussen diplomaten, je eigen e-mail. Dat slot is veilig omdat bepaalde rekensommen voor computers praktisch onoplosbaar zijn. Volgens The Guardian groeit onder computerwetenschappers het vermoeden dat AI daar verandering in kan brengen.
+
+De belangrijkste stem is de Amerikaanse informaticus Scott Aaronson. Hij schreef dat hij uit meerdere betrouwbare bronnen vrijwel zeker weet dat AI-labs op een of meer bommen zitten in de cryptografie, de wetenschap van versleuteling. Wat die ontdekkingen precies inhouden, weet hij naar eigen zeggen veel minder zeker. OpenAI en Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, hebben er niet publiekelijk op gereageerd.
+
+Belangrijk: er is geen enkele kraak van een gangbare versleuteling bevestigd. Het zijn geruchten. Toch nemen experts ze serieus. Alan Woodward van de Universiteit van Surrey zegt dat mensen erop voorbereid moeten zijn dat er plotseling iets opduikt, al verdwijnt versleuteling volgens hem niet binnen een week. Steven Murdoch van University College London wijst erop dat de overstap naar nieuwe, sterkere versleuteling gepland stond rond tweeduizend tweeëndertig, en dat die datum waarschijnlijk niet gehaald wordt.
+
+Waarom doet dit ertoe? Tot nu toe was de quantumcomputer de grote toekomstige bedreiging voor versleuteling. Nu wordt AI genoemd als mogelijk snellere route. Sceptici zeggen dat geruchten zonder bewijs vooral onrust zaaien. Anderen vinden dat juist het zwijgen van de labs vragen oproept over wie zulke kennis beheert.
+
+Dan het thema van de zondag: Nederland en Europa. Vandaag: het Amerikaanse wetsvoorstel dat ASML raakt.
+
+Het gaat om de MATCH Act, een voorstel van Democraten en Republikeinen samen in het Amerikaanse Congres. Het dwingt bondgenoten als Nederland en Japan om strengere exportregels tegenover China in te voeren. Doen ze dat niet, dan kan Washington zelf beperkingen opleggen aan hun machines voor het maken van chips. Volgens verschillende analyses kan het ook onderhoud en reparatie raken van ASML-machines die al in China staan. China is goed voor ongeveer een vijfde van de omzet van ASML.
+
+Het voorstel is gekoppeld aan de Amerikaanse defensiebegroting, en een stemming wordt rond half december verwacht. Omdat die begroting vrijwel zeker wordt aangenomen, probeert het kabinet het voorstel los te weken.
+
+De toon is ongewoon scherp. Minister Sjoerd Sjoerdsma van Buitenlandse Handel zei donderdag in de Tweede Kamer dat Nederland zich niet laat vertellen wat het moet doen, en dat de plannen veel te ver gaan. Hij noemde het een dubbele standaard dat Amerika nog wel geavanceerde AI-chips naar China laat gaan. De Kamer steunt hem breed. Premier Rob Jetten noemde het voorstel vrijdag disproportioneel. Hij wil het half december zelf bespreken met president Trump tijdens de G-twintig in Miami. Volgens Jetten is de stemming in het Congres omgeslagen door de affaire rond Nvidia. Nederland werkt samen met de Europese Commissie, Frankrijk en Duitsland, en Europa overweegt tegenmaatregelen.
+
+De standpunten lopen uiteen. Voorstanders in Washington willen het gat dichten waardoor China met westerse machines toch geavanceerde chips maakt. Jetten waarschuwt dat te strenge beperkingen China juist aansporen om zelf te vernieuwen.
+
+Dan het nieuws van de dag. In Taiwan, waar het grootste deel van de geavanceerde chips wordt gemaakt, is het referendum over kernenergie volgens voorlopige uitslagen van persbureau CNA aangenomen. Er waren ruim vijf miljoen stemmen voor nodig, en dat werden er net iets meer. De regering respecteert de uitkomst, maar zegt voorzichtig te werk te gaan; een kerncentrale gaat niet automatisch weer open. Het doet ertoe omdat chipfabrieken steeds meer stroom vragen.
+
+En OpenAI heeft Apple op zijn beurt aangeklaagd, in een rechtbank in Californië. Apple begon in juli een zaak over gestolen bedrijfsgeheimen rond de hardware van OpenAI. OpenAI beschuldigt Apple nu zelf van diefstal van ontwerpen en van druk op gezamenlijke toeleveranciers om niet voor OpenAI te werken. Het zijn beschuldigingen. Het doet ertoe omdat OpenAI voor zijn eigen apparaten afhankelijk is van een handvol fabrikanten.
+
+Om in de gaten te houden: half december, als het Congres stemt over de defensiebegroting en Jetten Trump spreekt.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
