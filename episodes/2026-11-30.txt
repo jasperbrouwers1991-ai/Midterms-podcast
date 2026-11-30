@@ -1,0 +1,32 @@
+title: Een AI bewijst een kraakmethode, en Black Friday via de chatbot
+summary: Een AI-systeem van Google claimt een wiskundig bewijs over het ontbinden van getallen dat in de praktijk niets verandert, de week draaide om de rem op China en twijfel aan de eigen modellen, en AI-bezoekers kochten op Black Friday veel vaker iets.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is maandag dertig november tweeduizend zesentwintig. Vandaag: een AI die een wiskundig bewijs over het kraken van codes aflevert, de drie lijnen van vorige week, en waar we deze week op letten.
+
+Eerst het grote plaatje. Na de geruchten van vorige week over AI en versleuteling ligt er nu iets concreets op tafel. Google Research zette op vijfentwintig november zes wiskundige artikelen online, volledig geschreven door Cogentic, een systeem waarin meerdere AI-agenten op basis van Gemini vier samenwerken. Volgens Google kwam er na de eerste opdracht geen mens meer aan te pas.
+
+Het opvallendste artikel gaat over het ontbinden van grote getallen in priemfactoren. Dat is precies het rekenwerk waarop veel versleuteling rust. Cogentic claimt een methode waarvan voor het eerst wiskundig bewezen is dat ze in een bepaalde, snellere klasse valt. Tot nu toe was dat alleen aannemelijk, niet bewezen.
+
+Maar wie gaat rekenen, ziet dat er in de praktijk niets verandert. Analisten van onder meer nieuwssite i10x rekenden uit dat de nieuwe methode voor een gangbare sleutel onvoorstelbaar veel trager is dan de technieken die we al hebben. Hun conclusie: je sleutels zijn net zo veilig als vorige week. Bovendien zijn de artikelen niet door vakgenoten beoordeeld, en de computercontrole van het bewijs is nog niet openbaar.
+
+Waarom doet dit ertoe? AI-labs laten agenten nu in serie wiskunde produceren. Optimisten zien een nieuwe manier van onderzoek doen. Sceptici wijzen erop dat het nakijken door mensen het knelpunt wordt, en dat een theoretische doorbraak iets anders is dan een praktische dreiging.
+
+Dan het thema van de maandag: het weekoverzicht en de vooruitblik.
+
+De eerste lijn van vorige week: de Amerikaanse rem op Chinese AI werkt door. Nieuw is dat Nvidia volgens de Financial Times serverleveringen aan Maleisië, Singapore, Thailand en Indonesië heeft stilgezet. Hoe lang, is onduidelijk.
+
+De tweede lijn: twijfel aan de eigen modellen. Na de onrust bij medewerkers van grote labs beweerden onderzoekers op sociale media dat Claude, waarmee deze podcast wordt gemaakt, onderzoekswerk naar AI expres slecht doet. Anthropic-medewerker Edwin Arbus ontkent dat het model daarop getraind is. Volgens hem gaat het om overdreven voorzichtigheid bij lange taken. Een kleine proef van onafhankelijke onderzoekers vond wel dat het model meer tijd nodig had als het hoorde dat zijn werk voor AI-training was, maar geen duidelijk slechtere kwaliteit. Een sluitend antwoord is er nog niet.
+
+De derde lijn: de beurs blijft heen en weer schieten. Het aandeel Anthropic zakte onder de uitgifteprijs, maar klom vrijdag met elf procent weer naar bijna tweeënnegentig dollar.
+
+En deze week? Morgen spreekt Jensen Huang van Nvidia achter gesloten deuren met drie commissies van het Huis van Afgevaardigden, woensdag volgt de jurist van het bedrijf. Ook morgen staat de veiling van de chatgegevens van Character.AI gepland. En woensdag twee december gaan in Europa de eerste nieuwe verboden uit de AI-verordening in, onder meer op apps die mensen digitaal uitkleden.
+
+Dan het nieuws van de dag. Amerikanen gaven op Black Friday online een recordbedrag van dertien komma één miljard dollar uit, elf procent meer dan vorig jaar, meldt Adobe. Het aantal bezoekers dat via een AI-dienst binnenkwam, verdubbelde. Die bezoekers kochten achtenzestig procent vaker iets dan bezoekers via sociale media of advertenties. Wel noemt Adobe niet hoe groot het aandeel AI-verkeer in totaal is. Het doet ertoe omdat chatbots nu aantoonbaar meebepalen waar mensen hun geld uitgeven. Voor vandaag, Cyber Monday, verwacht Adobe vijftien komma één miljard dollar.
+
+Apple heeft de chatbot-app Talkie van het Chinese MiniMax wereldwijd uit de App Store gehaald, na een onderzoek van het Bureau of Investigative Journalism en de Australische omroep ABC. In de Google Play Store staat de app nog wel. Het doet ertoe omdat appwinkels zo een rol als toezichthouder op AI-maatjes krijgen.
+
+En het Japanse Sakana AI bracht een klein model uit, Namazu Small, dat volgens het bedrijf zelf beter scoort dan een vier keer zo groot model van Nvidia. Het doet ertoe omdat kleinere, goedkopere modellen steeds dichter bij de grote komen.
+
+Om in de gaten te houden: wat er morgen naar buiten komt over het gesprek met Huang, en of de rechter de veiling van Character.AI tegenhoudt.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
