@@ -1,0 +1,30 @@
+title: Anthropic trapt op de rem, en hoeveel AI bouwt AI al zelf?
+summary: Anthropic stelt de training van zijn volgende model uit en vraagt het Congres om een snelheidslimiet, OpenAI volgt zonder details, en Google zegt dat AI zijn eigen vooruitgang versnelt zonder te laten zien hoeveel.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is dinsdag één december tweeduizend zesentwintig. Vandaag: twee grote AI-labs die zelf om een rem vragen, en de vraag die daaronder ligt: hoeveel bouwt AI al aan zijn eigen opvolger?
+
+Eerst het grote plaatje. Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, stelt de training van zijn volgende grote model minstens zes weken uit, tot januari. Dat schrijft topman Dario Amodei in een nieuw essay. De reden volgens hem: de beveiliging van het model en het werk om het betrouwbaar te laten gedragen moeten eerst beter. Er was volgens Amodei geen incident. Lukt het in januari niet, dan duurt het uitstel langer.
+
+Tegelijk vraagt Amodei het Amerikaanse Congres om wetten. De opvallendste is een snelheidslimiet: na het trainen van een veel sterker model moet een bedrijf zestig tot negentig dagen wachten voordat dat model mag helpen zijn opvolger te bouwen. Anthropic houdt zich zelf vrijwillig aan veertien dagen, als experiment. Verder wil hij verplichte tests door de overheid of erkende controleurs, overheidsinspecteurs binnen de labs, zoals bij banken, en een toezichthouder die training kan stoppen als de veiligheid achterblijft.
+
+Een paar uur later kwam OpenAI. Sam Altman en Greg Brockman pleiten voor grenzen aan hoe slim superintelligentie mag worden vergeleken met mensen, grenzen die meeschuiven als veiligheidstechniek beter wordt. Maar zoals TechCrunch opmerkt: zonder handhaving en zonder rol voor de overheid.
+
+Waarom doet dit ertoe? Voorstanders zien eindelijk concrete voorstellen van de bedrijven zelf. Critici wijzen erop dat bedrijven die regels voorstellen, ook de regels kunnen vormen. Veiligheidscommentator Zvi Mowshowitz noemt het uitstel goed, maar vindt dat Amodei zonder bewijs stelt dat de risico's heel klein kunnen blijven.
+
+Dan het thema van de dinsdag: modellen en onderzoek. De snelheidslimiet draait om recursieve zelfverbetering. Dat betekent: AI die helpt een betere AI te bouwen, die weer een betere bouwt. Hoe ver is dat echt?
+
+Google DeepMind geeft twee signalen die schuren. Koray Kavukcuoglu, sinds augustus de baas van Gemini, zei zondag tegen de Financial Times dat zelfverbetering heeft bijgedragen aan de sprong van Gemini vier en aan het snellere tempo van nieuwe versies. Google bracht in zes weken vier varianten uit. Kavukcuoglu beloofde ook dat Google nooit helemaal het menselijk toezicht zal opgeven.
+
+Maar hoeveel AI bijdroeg, zei hij niet. En Googles eigen veiligheidsrapport van oktober is voorzichtiger. Daarin staat dat ruim driekwart van de nieuwe programmacode bij DeepMind door AI wordt geschreven. Toch werd in september maar bijna twaalf procent van de codewijzigingen volledig aan AI-agenten overgelaten, tegen ruim zeven procent in april. Bij ongeveer achtentachtig procent moest een mens nog sturen of zelf schrijven. Het rapport vond geen meetbare versnelling van het onderzoek als geheel. De onderzoekers schrijven de vooruitgang vooral toe aan meer rekenkracht en investeringen.
+
+Het patroon: AI doet het goed bij duidelijk omschreven taken die je kunt nakijken, en slecht bij het bedenken van nieuwe onderzoeksrichtingen. Optimisten zien het begin van een versnelling. Sceptici zeggen dat zolang niemand cijfers publiceert, niemand kan controleren of er echt iets versnelt.
+
+Dan het nieuws van de dag. Nvidia benoemt een hoofd naleving en een hoofd beveiliging, die direct aan Jensen Huang rapporteren. Meer klanten buiten Amerika moeten software gebruiken waarmee Nvidia bijhoudt waar zijn chips staan. Het bedrijf zegt ook dat het Congres per land wettelijke grenzen mag stellen aan chipverkoop. Dat doet ertoe omdat Huang vandaag achter gesloten deuren door drie commissies van het Huis van Afgevaardigden wordt ondervraagd.
+
+Amazon wil volgens Bloomberg complete systemen met zijn eigen Trainium-chips verkopen voor de datacenters van andere bedrijven, met leveringen vanaf eind tweeduizend zevenentwintig. Dat doet ertoe omdat Amazon zo rechtstreeks met Nvidia gaat concurreren, ook buiten zijn eigen cloud.
+
+En China Telecom bracht een open model uit, Xing vier punt één, volledig getraind op ruim achtduizend chips van Huawei. Volgens het bedrijf zelf presteert het goed op taken voor agenten; onafhankelijke tests zijn er nog niet. Het doet ertoe omdat China laat zien dat grote modellen ook zonder Amerikaanse chips te trainen zijn.
+
+Om in de gaten te houden: wat er naar buiten komt uit het verhoor van Huang, en of andere labs zich bij de oproep tot een rem aansluiten.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
