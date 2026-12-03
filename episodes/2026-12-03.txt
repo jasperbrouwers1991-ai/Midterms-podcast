@@ -1,0 +1,32 @@
+title: AI-hackers raken overheden, en wat werkgevers echt van starters willen
+summary: Canada en Groot-Brittannië melden aanvallen waarbij hackers AI-hulpmiddelen gebruikten, de OESO vindt nog geen grootschalig banenverlies door AI maar wel risico voor starters, en Amazon brengt een eigen open model uit.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is donderdag drie december tweeduizend zesentwintig. Vandaag: hoe AI-gestuurde aanvallen overheidssystemen raken, en wat nieuw onderzoek zegt over banen en over de vaardigheden die werkgevers bij starters zoeken.
+
+Eerst het grote plaatje. Aanvallen met hulp van AI raken nu ook gewone overheidsdiensten. In Canada werd het systeem gehackt waarmee bedrijven vergunningen aanvragen voor de export van militaire en strategische goederen. Volgens de Canadese regering gebruikten de aanvallers vermoedelijk AI-hulpmiddelen. De inbraak werd op vijfentwintig november ontdekt, het systeem ging offline en draaide pas drie dagen later weer. Of er gegevens zijn gestolen en wie de daders zijn, is nog niet bekend.
+
+In Groot-Brittannië moest het ministerie dat uitkeringen regelt na een aanval online diensten uitzetten. Veertienhonderd extra ambtenaren werden naar de telefoonlijnen gestuurd. Premier Andy Burnham zei tegen Britse parlementariërs dat het nationale cyberbeveiligingscentrum in november meer meldingen van aanvallen met AI-hulp kreeg dan in de zes maanden daarvoor samen. Dat zijn meldingen, geen bevestigde aanvallen.
+
+Tegelijk liet het Britse AI Security Institute zien wat de nieuwste modellen kunnen. In een nagebootst computernetwerk, de zwaarste aanvalsoefening van het instituut tot nu toe, voltooide GPT zes punt twee Astra van OpenAI de opdracht in alle twaalf pogingen. Dat gebeurde wel met de veiligheidsremmen uit en zonder internet.
+
+Waarom doet dit ertoe? Waar het vroeger dagen kostte om een systeem binnen te komen, kan dat nu sneller en op grotere schaal. Het Canadese cybercentrum benadrukt dat aanvallen nog niet volledig zelfstandig verlopen. Beveiligers zien ook een voordeel: dezelfde modellen vinden lekken voordat aanvallers dat doen. Critici vinden dat bedrijven zulke modellen pas breed beschikbaar mogen maken als verdedigers voorsprong hebben.
+
+Dan het thema van de donderdag: AI aan het werk. Vandaag: wat werkgevers echt doen met hun personeel.
+
+De OESO, de club van rijke landen, publiceerde deze week een onderzoek onder ruim achtduizend werkgevers en tweeëntwintigduizend werknemers in veertien landen. Nederland deed niet mee. De conclusie: er is nog geen sprake van grootschalig banenverlies door AI. Van de werkgevers die AI gebruiken, zegt elf procent het afgelopen jaar minder mensen in dienst te hebben. Bij werkgevers zonder AI is dat ongeveer even vaak. Negenendertig procent van de AI-gebruikers nam juist personeel aan.
+
+Maar waar AI wel een rol speelde bij ontslagen, werden vooral beginners geraakt. Bijna de helft van die werkgevers zegt dat mensen aan het begin van hun loopbaan harder getroffen werden. Zestien procent van de werknemers is erg bezorgd om binnen een jaar zijn baan aan AI te verliezen. Opvallend: wie AI niet gebruikt, is nu banger dan wie het wel gebruikt.
+
+Een Amerikaanse enquête van Gallup en de Lumina Foundation onder werkgevers geeft een gemengd beeld voor starters. Vierendertig procent zegt door AI meer starters aan te nemen, drieëntwintig procent minder, en tweeënveertig procent ziet geen verschil. Ruim twee derde zegt wel dat AI verandert welke vaardigheden ze zoeken. Bovenaan staat niet AI-kennis maar communicatie. Slechts dertig procent vindt het kunnen werken met AI-hulpmiddelen heel belangrijk. Kritisch denken is volgens werkgevers het moeilijkst te vinden.
+
+Optimisten zien hierin bewijs dat AI vooral taken verandert, niet banen schrapt. Sceptici wijzen erop dat het om momentopnames gaat, en dat de instap voor jongeren als eerste krimpt.
+
+Dan het nieuws van de dag. Amazon bracht Ergo uit, zijn eerste eigen model met open gewichten. Dat betekent dat bedrijven het zelf mogen draaien en aanpassen. Het is gemaakt voor programmeren en agenten. Volgens Amazon zelf is het het beste Amerikaanse open model voor programmeren, maar het Chinese Kimi scoort op Amazons eigen test nog hoger. Het doet ertoe omdat Amerikaanse bedrijven terrein willen terugwinnen op Chinese open modellen.
+
+Meta verkoopt vanaf vandaag in Amerika Muse Charm, een AI-hulpje zo groot als een sleutelhanger, voor tweehonderdnegenennegentig dollar inclusief een jaar mobiel internet. Bellen kan er niet mee. Het doet ertoe omdat AI-bedrijven naast de telefoon een eigen apparaat zoeken.
+
+En Apple breidt zijn rechtszaak tegen OpenAI uit en beschuldigt het bedrijf nu van diefstal van minstens vierhonderdeenentachtig bedrijfsgeheimen. Het zijn beschuldigingen. Het doet ertoe omdat de strijd om AI-apparaten naar de rechtszaal verschuift.
+
+Om in de gaten te houden: vandaag verschijnt Jensen Huang van Nvidia voor het eerst in het openbaar voor de Amerikaanse Senaat.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
