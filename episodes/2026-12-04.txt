@@ -1,0 +1,32 @@
+title: Washington wil sneller nieuwe sloten, en Huang onder vuur in de Senaat
+summary: Amerikaanse veiligheidsdiensten vragen om snellere overstap naar nieuwe versleuteling na meldingen van AI-bedrijven, senatoren geloven Nvidia-topman Jensen Huang niet, en Brussel beschuldigt Meta van falen tegen AI-oplichting.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is vrijdag vier december tweeduizend zesentwintig. Vandaag: waarom Amerikaanse veiligheidsdiensten haast maken met nieuwe versleuteling, en hoe Jensen Huang van Nvidia het er in de Senaat van afbracht.
+
+Eerst het grote plaatje. De geruchten over AI en versleuteling krijgen nu een officieel antwoord. Drie Amerikaanse diensten, waaronder de inlichtingendienst NSA en het cyberbureau CISA, meldden woensdag dat AI-bedrijven recente ontdekkingen hebben gedeeld die de veiligheid raken van sommige versleuteling die nu in gebruik is. Welke bedrijven en welke ontdekkingen, zeggen ze niet. Wel benadrukken ze dat er geen directe, wijdverspreide dreiging is.
+
+Toch moet het tempo omhoog. De NSA vraagt beheerders van de gevoeligste militaire netwerken om onmiddellijk over te stappen op zogeheten post-quantumversleuteling. Dat zijn nieuwe sloten die bestand moeten zijn tegen quantumcomputers. Volgens de NSA verzamelen tegenstanders nu al versleutelde gegevens, om die later te kraken. Acht bedrijven, onder wie Amazon, Apple, Google, Microsoft, OpenAI en Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, steunen die oproep in een gezamenlijke verklaring.
+
+Er zit een ongemakkelijke kant aan. Ook de nieuwe standaarden rusten deels op zogeheten roosters, een type wiskundig probleem. En Anthropic schrijft over zijn eigen onderzoek dat het het vertrouwen in een bepaald soort roosters op lange termijn verlaagt. Volgens Amerikaanse planning moeten de belangrijkste overheidssystemen pas in tweeduizend dertig en eenendertig over zijn.
+
+Waarom doet dit ertoe? Versleuteling vervangen duurt jaren. Sommige experts zien vooral een verstandige voorzorg. Anderen vinden het zorgelijk dat bedrijven ontdekkingen doen die raken aan ieders veiligheid, terwijl het publiek niet hoort wat er precies gevonden is.
+
+Dan het thema van de vrijdag: regels en politiek. Vandaag: Jensen Huang in het openbaar voor de bankencommissie van de Senaat.
+
+Huang verontschuldigde zich voor zijn buitenechtelijke relatie met Alice Huang, oud-bestuurder van Megaspeed, die van spionage voor China wordt verdacht. Hij gaf voor het eerst toe dat er computers met Nvidia-chips naar China worden gesmokkeld, verderop in de keten. Maar hij zei niet te geloven dat Megaspeed zelf chips heeft doorgesluisd.
+
+De senatoren waren hard, van beide partijen. Democraat Elizabeth Warren zei dat Huang herhaaldelijk tegen het publiek heeft gelogen. Republikein Pete Ricketts zei dat hij geen woord gelooft van wat Huang zegt. Republikein Bill Hagerty gaf het bestuur van Nvidia een onvoldoende voor goed bestuur. Het zijn beschuldigingen, geen vaststellingen.
+
+Huang verdedigde ook zijn standpunt over export. Volgens hem geeft Amerika, als het zich helemaal afsluit, veertig tot zestig procent van de wereldmarkt direct aan China. Oudere generaties chips moeten wereldwijd kunnen concurreren, vindt hij.
+
+Wat betekent dit voor de regels? Volgens Amerikaanse media willen Kamerleden nog voor het einde van het jaar wetten aannemen die chipexport strenger controleren, zoals de Chip Security Act. Minister van Handel Howard Lutnick verschijnt op zeventien december in het openbaar voor dezelfde commissie. Voorstanders van strenger toezicht zien in de hoorzitting bewijs dat zelfregulering niet werkt. Huang en andere tegenstanders waarschuwen dat te strenge regels Chinese concurrenten juist helpen.
+
+Dan het nieuws van de dag. De Europese Commissie beschuldigt Meta ervan Europese gebruikers van Facebook en Instagram onvoldoende te beschermen tegen oplichtingsadvertenties. Het gaat om miljoenen advertenties, vaak met nagemaakte video's van bekende mensen die nepbeleggingen aanprijzen, samen goed voor miljarden vertoningen in Europa. Het is een voorlopige bevinding onder de digitaledienstenwet. Meta bestrijdt die en zegt miljoenen nepaccounts en advertenties te hebben verwijderd. De boete kan oplopen tot zes procent van de wereldwijde omzet. Het doet ertoe omdat AI oplichting goedkoper maakt, en Brussel de platforms daarvoor verantwoordelijk houdt.
+
+Het Franse Mistral voorziet wat zijn AI maakt voortaan van een onzichtbaar watermerk en een digitaal label met tijdstempel. In zijn programmeertool staat dat standaard aan, elders is het een keuze. Het doet ertoe omdat de Europese AI-verordening zulke herkenbaarheid steeds meer gaat eisen.
+
+En Discovery Loop, een start-up van Google-veteraan Jeff Dean, haalde een startkapitaal op van één komma twee miljard dollar, ook van Google-moeder Alphabet. Het bedrijf laat AI-agenten zelf onderzoek verbeteren. Het doet ertoe omdat beleggers nu fortuinen zetten op het idee dat AI het onderzoek zelf versnelt.
+
+Om in de gaten te houden: maandag zeven december, als het Californische parlement terugkomt en een rechter beslist over de verkoop van de chatgegevens van Character.AI.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
