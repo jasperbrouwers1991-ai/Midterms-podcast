@@ -121,17 +121,10 @@ De podcast ging op 27 oktober 2026 over van de Amerikaanse tussentijdse verkiezi
 - Beursgang Anthropic 83 dollar, circa 1,5 biljoen, ruim 81 mld opgehaald, grootste ooit; Paulson waarschuwt; GAO-test chatbots aanslagplannen binnen 12 uur (Hassan).
 - GPT-6.2 Astra/Sol (Astra 8/40 dollar, index 62 vs Fable 5.2 65, "High" zelfverbetering).
 
-## 2026-11-20
-- Thema vrijdag (regels en politiek), invalshoek: Europees Hof, zaak C-250/25 Like Company vs Google (Gemini), advies advocaat-generaal Szpunar 3 nov.
-- Szpunar (niet-bindend): training in principe onder tekst- en datamining-uitzondering bij legale toegang en geen bezwaar; ophalen voor antwoord kan uitgeversrecht schenden bij omzeilen betaalmuur/robotblokkade of herkenbaar overnemen formulering (vervangt origineel); feiten niet beschermd. Hongaarse rechter weegt feiten; Hof oordeelt later, volgende keer alleen uitspraak bespreken.
-- Reacties: Google (taalpatronen, afmelden mogelijk); European Publishers Council positief over geen automatische toestemming. Nog niet genoemd: Balaton-aquariumvoorbeeld (Kozsó), Lucchi-citaat, Quintais/Mezei, standpunten lidstaten bij zitting.
-- Grote plaatje: banken schuiven schade AI-agenten naar klant (TechCrunch 18 nov): Citi nieuw hoofdstuk voorwaarden (agenthandelingen gelden als goedgekeurd, ook na hack; eigen Citi-agenten uitgezonderd); PNC, Citizens; JPMorgan/BofA in oktober.
-- Amerikaanse wet beperkt consumentenverlies onbevoegde betalingen tot 50-500 dollar; agent als goedgekeurd valt erbuiten; niet getoetst door rechter/toezichthouder.
-- Citi (Skift, 11 nov): makers agenten moeten betalen; Visa-onderzoek 75+ agenten, 43% fouten. Nog niet genoemd: helft rondde fout af, Gemini/Muse circa 82% goed; Wells Fargo-voorwaarden 24 nov (één bron).
-- Anthropic eerste handelsdag (uitkomst, 19 nov): open 111,50 dollar (+34%), slot 97,17 (+17%), circa 1,75 biljoen volledig verwaterd (The National); brede beurs lager. Vermeld: podcast gemaakt met Claude.
-- Commissie Buitenlandse Zaken Huis (Mast, CNBC 19 nov): BIS keurde dec 2025-mei 2026 ruim 879.000 H200/AMD-chips voor China goed van 3,4 mln aangevraagd.
-- DEFIANCE Act: Senaat aangenomen; Paris Hilton en Ocasio-Cortez dringen aan op stemming Huis (CNBC 18 nov). Volgende keer alleen uitkomst bespreken.
-- Nog niet behandeld: Gemini 4 Neon ($3/$15, 1M context); Moody's vooruitzicht Nvidia naar stabiel; MAS-waarschuwing agenten en liquiditeit; Coinbase blokkeert 4,7 mln deepfake-Musk; Palo Alto koopt Applied Compute 4,5 mld; Meta Muse leest Signal-meldingen; schooldistricten NY/LA/Chicago heroverwegen Google Search; OpenAI chipontwerp met AI; Bartz-schikking eerste betalingen week 23 nov; Internet Licensing Collective (12 nov); Sierra circa 30 mld; Nadella-uitkoop 60.000.
+## 2026-11-20 (samengevat)
+- Thema: Europees Hof C-250/25 Like Company vs Google, advies Szpunar (training onder tdm-uitzondering; ophalen voor antwoord kan uitgeversrecht schenden); alleen uitspraak Hof bespreken.
+- Banken schuiven schade AI-agenten naar klant (Citi-voorwaarden, PNC, Citizens; Visa 75+ agenten 43% fouten); Anthropic eerste handelsdag open 111,50/slot 97,17.
+- BIS keurde ruim 879.000 H200/AMD-chips China goed (Mast); DEFIANCE Act Senaat aangenomen, alleen uitkomst Huis.
 
 ## 2026-11-21
 - Thema zaterdag (maatschappij en veiligheid), invalshoek: chatbots en psychische gezondheid, GAO Science & Tech Spotlight GAO-27-109184 (20 nov).
@@ -300,3 +293,13 @@ De podcast ging op 27 oktober 2026 over van de Amerikaanse tussentijdse verkiezi
 - Discovery Loop (Jeff Dean e.a.) 1,2 mld dollar startkapitaal (Radical/Khosla, Alphabet); 5.000+ verbeterlussen niet genoemd (claim).
 - Aangekondigd: Californisch parlement en Character.AI-verkoophoorzitting 7 dec; Lutnick 17 dec. Volgende keer alleen uitkomst bespreken.
 - Nog niet behandeld: Anthropic-claim invariante-deelruimteprobleem tegenvoorbeeld (Lean, onbeoordeeld); FrontierCS 2 (Opus 5.5 28/48); Gemini 4 Live/Live Translate; OpenAI Dots wereldwijd/EU; Claude on-premises via AWS AI Factories; OpenAI GPT-6.2 Cyber op Bedrock; OpenAI-SpaceX Grok Build-deal; Sanders "nationale noodtoestand" (onbevestigd); Anthropic lab India 2027; NHS CaRi-Heart; Perplexity AI-agent aanval; ReLeak Copilot; Amazon haalt AI-speelgoed weg; GPTZero LinkedIn 41,6%; Macron Adopt AI; VN autonome wapens geen akkoord; Business Insider -25%; Character.AI verkocht aan Smirks and Pangs (Engadget, onbevestigd).
+
+## 2026-12-05
+- Thema zaterdag (maatschappij en veiligheid), invalshoek: energie en klimaat, Britse datacenterplannen vs klimaatdoelen (The Guardian/SourceMaterial, 4 dec). Vermeld: podcast gemaakt met Claude.
+- Guardian/SourceMaterial: analyse circa 2.900 Britse datacenters; circa 140 nieuwe gepland; volledig gebouwd 153 TWh per jaar, meer dan helft Britse stroomverbruik 2025; risico langer gas, klimaatdoelen.
+- Kanttekeningen genoemd: niet alle plannen gebouwd (speculatieve netaanvragen), sector wijst op wind/zon-contracten; regering wil meer datacenters (AI-groeigebieden); link Nederlands vol stroomnet. Nog niet genoemd: concrete gascentrales/uitstoot per project, NESO-cijfers, reactie regering.
+- Grote plaatje: WSJ: OpenAI eind november circa 50 mld dollar jaaromzet, vlak t.o.v. twee maanden eerder, bijna 20% onder intern Q4-doel (niet bevestigd door OpenAI); wereldwijde daling AI-aandelen incl. Nvidia; OESO verhoogt groeiverwachting maar waarschuwt voor AI-koersval. Gizmodo: ontwikkelaars willen overtollige gehuurde rekenkracht doorverhuren; TechCrunch: betalen rekenkracht grootste obstakel. Nog niet genoemd: OESO over AI-aanvallen als economisch risico (FT), Bitcoin tweejaarsdieptepunt na versleutelingswaarschuwing, Nvidia vertraagde 10-Q (Semafor).
+- Witte Huis-taskforce (Semafor, 3 dec): niet-bindend akkoord met o.a. OpenAI, Google, Meta, Anthropic, Nvidia, SpaceX; vóór 31 dec interne veiligheidsteams en externe controleurs, eind jan onafhankelijke nalevingscommissies/interne controlestandaarden. Volgende keer alleen uitkomst (zijn controleurs aangewezen) bespreken.
+- DeepSeek (Bloomberg/The Information): overweegt sterkste modellen niet meer open vrij te geven (cyberrisico, drieledig risicokader).
+- DoorDash: datalek met AI-hulp, adressen/contactgegevens klanten VS, Canada, Australië, Nieuw-Zeeland (Bloomberg); omvang niet genoemd.
+- Nog niet behandeld: Anthropic in Nasdaq-100 per 21 dec (Fast Entry); Cognition 3+ mld bij 78 mld; MiniMax M4 op Huawei Ascend; Qwen4-35B-A3B; Google MedGemma 2; Mistral Crash Dynamics (Crashtral); Dumfries House-principes (King Charles, techbedrijven); Bill Gates waarschuwt golf AI-aanvallen banken/ziekenhuizen; Anthropic-onderzoek welzijn circa 2.000 Claude-gebruikers; OpenAI "how we measure alignment" (evaluatiebewustzijn 69,9% Astra 6.2); Tencent/Alibaba/ByteDance budgetten 2027 naar Chinese chips; Amazon AI-speelgoed voorafgoedkeuring onder 14, Californië moratorium; Wiener wil rem op zelfverbetering; Google Chrome-waarschuwing ECDSA P-256 vanaf 15 mrt 2027; ChatGPT Enterprise Californische overheid; Claude Science; ECB Vujčić 0,3-0,4 procentpunt productiviteit; Anthropic investeert in Ode (1,5 mld).

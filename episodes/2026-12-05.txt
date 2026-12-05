@@ -1,0 +1,32 @@
+title: OpenAI groeit minder hard, Britse datacenters schuren met het klimaat
+summary: De omzet van OpenAI blijft volgens de Wall Street Journal achter bij de eigen doelen en dat raakt de beurs, Britse datacenterplannen botsen met de klimaatdoelen, en het Witte Huis zet AI-labs een eerste deadline voor veiligheidstoezicht.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is zaterdag vijf december tweeduizend zesentwintig. Vandaag: wat er gebeurt als de omzet van de grootste AI-maker even stilvalt, en waarom de bouwplannen voor Britse datacenters schuren met de klimaatdoelen.
+
+Eerst het grote plaatje. De hele AI-bouw rust op één aanname: dat de omzet snel genoeg groeit om de enorme rekeningen voor chips en datacenters te betalen. Deze week kreeg die aanname een deuk. Volgens de Wall Street Journal sloot OpenAI november af met een jaaromzet van ongeveer vijftig miljard dollar. Dat is ongeveer evenveel als twee maanden eerder, en bijna twintig procent onder het interne doel voor dit kwartaal. OpenAI heeft de cijfers niet zelf bevestigd.
+
+De reactie op de beurs was direct. AI-aandelen wereldwijd gingen omlaag, ook dat van Nvidia. De OESO, de club van rijke landen, verhoogde deze week juist haar verwachting voor de wereldeconomie, maar waarschuwde tegelijk dat een flinke koersval van AI-bedrijven de groei kan raken.
+
+Tegelijk duiken signalen op van te veel ingekochte rekenkracht. Volgens Gizmodo proberen sommige AI-ontwikkelaars gehuurde rekenkracht die ze niet nodig hebben, door te verhuren. En TechCrunch schreef dat het grootste obstakel voor razendsnelle AI-vooruitgang misschien niet de techniek is, maar het geld om de rekenkracht te betalen.
+
+Waarom doet dit ertoe? Optimisten zeggen dat twee maanden geen trend zijn, en dat bedrijven AI pas net op grote schaal gaan inzetten. Sceptici zien juist het moment waarop beloofde groei en echte inkomsten uit elkaar gaan lopen. En wie geleend heeft op die beloofde groei, voelt dat het eerst.
+
+Dan het thema van de zaterdag: maatschappij en veiligheid. Vandaag: energie en klimaat, met Groot-Brittannië als voorbeeld.
+
+The Guardian zette samen met onderzoeksplatform SourceMaterial gegevens van zo'n tweeduizend negenhonderd Britse datacenters op een rij. De conclusie: er staan ongeveer honderdveertig nieuwe datacenters op de planning. Als die allemaal gebouwd worden, gebruiken ze samen honderddrieënvijftig terawattuur stroom per jaar. Een terawattuur is een miljard kilowattuur. Dat is meer dan de helft van alle stroom die Groot-Brittannië vorig jaar verbruikte.
+
+Dat botst met de Britse klimaatdoelen. Het land wil zijn stroom de komende jaren grotendeels schoon opwekken. Als datacenters zo snel bijkomen, moet er óf veel meer schone stroom komen, óf gaan gascentrales langer en harder draaien. Britse parlementariërs uitten eerder al dezelfde zorg.
+
+Er zijn ook kanttekeningen. Lang niet alle plannen worden werkelijkheid. Ontwikkelaars vragen vaak voor meer projecten een aansluiting aan dan ze echt bouwen, om zeker te zijn van een plek op het net. De sector wijst er bovendien op dat veel bedrijven contracten sluiten voor wind- en zonnestroom.
+
+De Britse regering wil juist meer datacenters, om mee te doen in de AI-race, en wijst daarvoor speciale groeigebieden aan. De vraag is dus niet óf er gebouwd wordt, maar wie betaalt voor de extra stroom en het net, en of de klimaatdoelen daarvoor opschuiven. Voor Nederland, waar het stroomnet al vol zit, is dat een bekend dilemma.
+
+Dan het nieuws van de dag. In Amerika hebben grote AI-bedrijven, onder wie OpenAI, Google, Meta en Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, met de AI-taskforce van het Witte Huis eerste deadlines afgesproken. Volgens nieuwssite Semafor moeten ze voor eind december interne veiligheidsteams en externe controleurs hebben, en eind januari onafhankelijke commissies die toezien op naleving. Het akkoord is niet bindend. Het doet ertoe omdat vrijwillige beloftes zo voor het eerst een datum krijgen.
+
+Het Chinese DeepSeek, bekend van zijn openbaar gedeelde modellen, overweegt volgens Bloomberg zijn sterkste modellen niet meer vrij te geven, uit zorg dat ze voor cyberaanvallen worden gebruikt. Het doet ertoe omdat open modellen tot nu toe het visitekaartje van de Chinese AI-sector waren.
+
+En bezorgdienst DoorDash meldt dat hackers met hulp van AI klantgegevens hebben buitgemaakt, waaronder adressen en contactgegevens, van klanten in Amerika, Canada, Australië en Nieuw-Zeeland. Het doet ertoe omdat AI-gestuurde aanvallen nu ook gewone consumenten raken.
+
+Om in de gaten te houden: of de AI-labs voor eind december echt externe controleurs aanwijzen, en wie dat dan zijn.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
