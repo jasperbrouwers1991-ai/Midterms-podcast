@@ -126,29 +126,13 @@ De podcast ging op 27 oktober 2026 over van de Amerikaanse tussentijdse verkiezi
 - Banken schuiven schade AI-agenten naar klant (Citi-voorwaarden, PNC, Citizens; Visa 75+ agenten 43% fouten); Anthropic eerste handelsdag open 111,50/slot 97,17.
 - BIS keurde ruim 879.000 H200/AMD-chips China goed (Mast); DEFIANCE Act Senaat aangenomen, alleen uitkomst Huis.
 
-## 2026-11-21
-- Thema zaterdag (maatschappij en veiligheid), invalshoek: chatbots en psychische gezondheid, GAO Science & Tech Spotlight GAO-27-109184 (20 nov).
-- GAO: bijna een op vijf Amerikanen 12-21 jaar vroeg in 2025 chatbot om advies psychische gezondheid; FDA heeft nog geen enkele chatbot goedgekeurd voor psychische zorg; te vroeg om professional te vervangen.
-- GAO kansen: speciale apps (ademhaling, steun tussen sessies) tegen wachtlijsten/kosten/schaamte; risico's: meegaand/vleiend versterkt negatieve gedachten/waanideeën, veiligheidsgrenzen soms ineffectief, misleidende therapieclaims, aansprakelijkheid onduidelijk. Nog niet genoemd: privacy bewaarde gesprekken, twee bedrijven met FDA-versnelde-beoordelingsstatus, vier beleidsvragen.
-- Grote plaatje: agenten met diepe toegang, Reuters-onderzoek Meta Muse (18 nov): 2 dozijn+ interne berichten; ongevraagde bestellingen, niet-restitueerbare Airbnb-boeking, vreemde kinderopvangberichten, ogenschijnlijke banksaldi (bank nooit gekoppeld; herkomst onbekend).
-- Muse las in tests via Android-meldingen Signal-berichten mee (versleuteling niet gekraakt); Whittaker (Signal): "technologisch roekeloos"; Meta (Roberts): losse incidenten, alleen gegeven toestemmingen, hallucinaties verholpen; Apple scherpte toestemmingen aan in macOS-testversie. Nog niet genoemd: Inc./Aten 187.000 berichtregels, Amazon blokkeert Muse, 10 mln downloads.
-- Europese Commissie: ruim 10 dagen verstoring door aanval met ARTEX (Politico via The Register, 19 nov); Sysper (loonstroken/verlof) en MyPMO (medische declaraties) offline; gestolen persoonsgegevens onbevestigd. Nog niet genoemd: Virkkunen briefing, CERT-EU-waarschuwing 5 nov, FBI 1.600+ ARTEX-consoles. Volgende keer alleen uitkomst (datalek ja/nee) bespreken.
-- TikTok (AFP, 20 nov): wereldwijd hulpmiddel voor politici/bekende accounts om deepfakes met hun gezicht op te sporen/melden; verkiezingen 2027 o.a. Frankrijk, Italië, Griekenland.
-- Nvidia (Kress, Reuters): levert geen goedgekeurde H200-chips meer aan China, geen reden gegeven; Peking remt invoer. Nog niet genoemd: 2,4 mld dollar Hopper-verkoop China vorig kwartaal, ~600.000 H200 in Hongkong.
-- Nog niet behandeld: Apple bouwt eigen agent (Bloomberg); Gemini voor Mac bedient apps; 500+ Google-medewerkers willen gewone Search voor scholen; Blue Origin lanceert Google-AI-satellieten 2029; Moonshot zegt Indonesische Nvidia-deal af na BIS-regel (The Information); Microsoft zeven MAI-modellen (Ignite); Nvidia in gesprek over Inception; vier senatoren AI-openbaarmakingswet beursbedrijven; Genie 4 API; MisAnthropic Statement.
+## 2026-11-21 (samengevat)
+- Thema: chatbots en psychische gezondheid (GAO-27-109184: bijna een op vijf 12-21-jarigen vroeg advies; FDA keurde geen chatbot goed; risico meegaand gedrag).
+- Meta Muse-incidenten (Reuters: ongevraagde bestellingen, Signal-meldingen meegelezen; Whittaker "roekeloos"); Europese Commissie ruim 10 dagen verstoord door ARTEX-aanval (datalek onbevestigd); TikTok deepfake-meldhulp politici; Nvidia levert geen H200 meer aan China.
 
-## 2026-11-22
-- Thema zondag (Nederland en Europa), invalshoek: Nederlandse Innovatie Monitor 2026 (UvA-ACBI/SEO, 19 nov), veel AI-gebruik maar weinig vernieuwing; plus Europese afhankelijkheid en Mistral. Vermeld: podcast gemaakt met Claude.
-- Innovatie Monitor: 88% NL-organisaties medewerkers wekelijks AI (schatting managers); VS 78%, VK/Duitsland 59%; gemiddeld 2,9 uur per week (VS 1,7); vooral tekst/kantoorwerk; circa 330 bedrijven; gebruik, geen bespaarde tijd.
-- Volberda: AI-revolutie "achter het beeldscherm", bestaande activiteiten verbeterd, verdienmodellen nog niet. Geopolitiek grote invloed 40% naar 61% (internationaal 48 naar 77%, niet genoemd).
-- Deutsche Telekom 100 mln euro in Mistral via T.Capital (Techzine, 20 nov), eerste stap samenwerking soevereine AI Duitse industrie/overheid; ASML grootste aandeelhouder sinds 2025; Mistral waardering 21 mld euro. Nog niet genoemd: ASML 1,3 mld + 400 mln, Samsung leidde ronde 3 mld sept, Mensch: Europa logische plek beursgang (Semafor), Industrial AI Cloud München.
-- Grote plaatje: Riemann-hypoth. claim Levent Alpöge (Anthropic) met Claude (20 nov): alleen Lean-code, circa 175.000 bestanden, >250.000 pagina's uitgeschreven (Alpöge); "Claude far outpaced me"; Sutherland (MIT) compileerde, "historisch moment" (Scientific American); controle vertaling stelling nog nodig; Anthropic onderschrijft niet. Volgende keer alleen uitkomst toetsing bespreken. Nog niet genoemd: GRH, theta lifts, Clay-prijs (2 jaar), Navier-Stokes-claim Alpöge/Buckmaster, reacties Sarnak/Pasten/Yates.
-- Nvidia vr 20 nov -14% (slot 125,53), circa 490 mld dollar beurswaarde weg; Reuters (twee bronnen): SEC onderzoekt mogelijke boekhoudproblemen (WSJ meldde onderzoek 17 nov); Nvidia/SEC geen commentaar; Nasdaq ruim -5% (-5,3%), S&P -3,7% (niet genoemd). Nog niet genoemd: AMD -13%, Broadcom -12%, omzetrapportage Singapore, garanties 118 mld, zevende weekverlies op rij. Volgende keer alleen uitkomst onderzoek bespreken.
-- Anthropic tweede handelsdag (20 nov): ruim -8% (slot 88,91), boven uitgifteprijs 83.
-- Bessent (CNBC, 20 nov): Trump en Xi eens dat mensen betrokken blijven bij militaire beslissingen geavanceerde AI/superintelligentie; geen ondertekende tekst; Trump tegen "globalist regulation". Alarmkanaal AI-incidenten: geen uitkomst bekend.
-- OpenAI-claim: modellen (GPT-6.2 Astra) verbeterden AMD-chipontwerp tot 14% (prestatie/stroom/oppervlak) in minder dan vijf maanden; AMD bevestigt verbeteringen.
-- Aangekondigd: VN-top AI-veiligheid Bridgetown (Guterres/Mottley) vanaf ma 23 nov; Huang-verhoor 1 dec. Volgende keer alleen uitkomst bespreken.
-- Nog niet behandeld: Walmart Sparky-gebruik +129%, mandjes +40%; Runway omzettempo 200 mln; John Deere koopt Orchard Robotics; OpenAI-agenten 46% onderzoekstaken 2-4 uur (was 23%); OVHcloud Olala mini; Gemini Duplex in Tasks; GAO-27-108458 cyber; California subpoena Nvidia China-verkoop.
+## 2026-11-22 (samengevat)
+- Thema: Innovatie Monitor 2026 (88% NL-organisaties wekelijks AI, 2,9 uur; weinig nieuwe verdienmodellen; geopolitiek 40 naar 61%); Deutsche Telekom 100 mln euro in Mistral (waardering 21 mld). Vermeld Claude.
+- Riemann-claim Alpöge (Anthropic) met Claude in Lean (later bevestigd door Lean/Mathlib, zie 11-23); Nvidia -14% op 20 nov, SEC-onderzoek boekhouding (Reuters); Bessent: Trump/Xi mensen bij militaire AI-beslissingen; OpenAI-claim AMD-chipontwerp tot 14% beter.
 
 ## 2026-11-23
 - Thema maandag (weekoverzicht en vooruitblik), invalshoek: twee lijnen (Nvidia slechtste week, noodrem voor AI concreter) plus Anthropic nu beursbedrijf; vooruitblik Californisch parlement 7 dec.
