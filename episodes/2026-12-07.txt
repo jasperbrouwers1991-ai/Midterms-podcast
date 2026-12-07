@@ -1,0 +1,28 @@
+title: Geheimhouding rond AI-wiskunde, en een week van rente en chips
+summary: De Amerikaanse inlichtingendienst wil volgens The New York Times dat AI-labs hun onderzoek naar versleuteling afschermen, we blikken terug op vorige week en vooruit naar rente, chipcijfers en Californië, en Character.AI heeft een koper.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is maandag zeven december tweeduizend zesentwintig. Vandaag: waarom de Amerikaanse overheid AI-onderzoek naar versleuteling achter slot en grendel wil, wat vorige week bepaalde, en waar we deze week op letten.
+
+Eerst het grote plaatje. Wie bepaalt wat er gebeurt met een gevaarlijke ontdekking van een AI-model? Die vraag is ineens concreet. Volgens The New York Times heeft de Amerikaanse inlichtingendienst NSA aan OpenAI en Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, gevraagd hun onderzoek naar het kraken van versleuteling te pauzeren. Verder werk zou alleen nog mogen in kleine teams die nauw met de dienst samenwerken. Techsite The Information meldde eerder dat OpenAI dat werk intern al had afgeschermd, na een memo aan medewerkers. De bedrijven hebben het verzoek niet publiekelijk bevestigd of ontkend.
+
+Ondertussen reageert de rest van de wereld. Internetbedrijf Cloudflare haalde zijn eigen deadline voor de overstap naar nieuwe versleuteling naar voren, van tweeduizend negenentwintig naar tweeduizend zevenentwintig.
+
+Waarom doet dit ertoe? Tot nu toe ging het debat over AI-veiligheid vooral over wat modellen zelf doen. Nu gaat het ook over wat ze ontdekken. Voorstanders van geheimhouding wijzen op de kernfysica in de jaren veertig: sommige kennis is te gevaarlijk om vrij te publiceren voordat verdedigers klaar zijn. Critici vinden het zorgelijk dat afspraken over kennis die ieders veiligheid raakt, achter gesloten deuren worden gemaakt tussen een inlichtingendienst en een paar bedrijven, zonder dat onafhankelijke wetenschappers kunnen meekijken.
+
+Dan het thema van de maandag: het weekoverzicht en de vooruitblik.
+
+Drie lijnen bepaalden vorige week. Eén: twijfel over de groei. Berichten over een stokkende omzet bij OpenAI zetten AI-aandelen wereldwijd onder druk. Twee: het vertrouwen in Nvidia. Na twee hoorzittingen in het Congres en een te laat ingeleverd kwartaalverslag ligt het bestuur van de grootste chipmaker onder een vergrootglas. Drie: beveiliging. Van aanvallen op overheden tot versleuteling: AI werd een veiligheidsvraagstuk.
+
+En deze week? Woensdag beslist de Amerikaanse centrale bank over de rente. Economen verwachten een verhoging, vanwege de hoge inflatie. Bank Citigroup waarschuwt dat duurder geld het lenen voor nieuwe datacenters kan afremmen. Diezelfde woensdag publiceert chipmaker Broadcom zijn cijfers. Dat bedrijf ontwerpt speciale AI-chips voor onder meer Google, en voorspelde eerder bijna tweeëntwintig miljard dollar omzet aan AI-chips in dit kwartaal. Een graadmeter voor de AI-bouw.
+
+In Californië wordt vandaag het nieuwe parlement beëdigd. Volgens nieuwssite CalMatters liggen er al wetsvoorstellen klaar, onder meer één om het tempo van de sterkste modellen af te remmen en één over verplichte veiligheidstests. Gouverneur Gavin Newsom wil deze week met een decreet de overheidsdiensten alvast laten voorbereiden. Zijn verkozen opvolger Xavier Becerra kan een speciale zitting uitroepen, zodat zulke wetten direct ingaan. Voorstanders willen haast. Tegenstanders vrezen dat één staat zo de regels voor het hele land bepaalt.
+
+Dan het nieuws van de dag. De veiling van Character.AI, de failliete app voor gesprekken met AI-personages, heeft een winnaar. Het bedrijf Smirks and Pangs betaalt vierentwintig komma zeven miljoen dollar, bijna tweeënhalf keer het openingsbod, voor de app inclusief de accounts en gesprekken van gebruikers. Disney koopt een apart deel. De koper belooft onder meer de bestaande privacyregels te volgen en gegevens niet door te verkopen. Maar gebruikers hoeven geen toestemming te geven, zoals tweeënveertig staten eisten. Vandaag begint de zitting waarop de rechter beslist. Het doet ertoe omdat dit bepaalt wat er met persoonlijke chatgesprekken gebeurt als een AI-bedrijf omvalt.
+
+Het Clay-instituut, dat een miljoen dollar uitlooft voor een bewijs van de Riemann-hypothese, heeft nog niet besloten of het met AI gemaakte bewijs daarvoor in aanmerking komt. Voorzitter Martin Bridson zei tegen de BBC dat de regels uit een tijd vóór AI stammen en dat het overleg loopt. Het doet ertoe omdat de wetenschap moet bepalen wie de eer krijgt als een machine veel van het werk doet.
+
+En het Chinese StepFun bracht Step vijf uit. Volgens het onafhankelijke testbureau Artificial Analysis scoort het model net onder het sterkste model van Alibaba, en het is goedkoper per taak. Het doet ertoe omdat Chinese labs ondanks de Amerikaanse exportregels blijven bijbenen.
+
+Om in de gaten te houden: woensdag, als rentebesluit en chipcijfers samen laten zien hoeveel ruimte er nog is voor de AI-bouw.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
