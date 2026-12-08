@@ -1,0 +1,28 @@
+title: Amodei gelooft niet in een wereldwijde pauze, en AI-wiskunde op de proef
+summary: Anthropic-topman Dario Amodei noemt een wereldwijde AI-pauze met China onwaarschijnlijk en pleit voor afremmen via chips, terwijl OpenAI en Google DeepMind grote wiskundeclaims doen die nog grotendeels ongecontroleerd zijn.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is dinsdag acht december tweeduizend zesentwintig. Vandaag: waarom de topman van Anthropic een wereldwijde pauze niet ziet gebeuren, en wat AI-wiskunde echt bewijst als een computer het nakijkt.
+
+Eerst het grote plaatje. Kan de wereld de ontwikkeling van de sterkste AI samen stilzetten? Dario Amodei, topman van Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, gaf zondagavond op X zijn antwoord. Een echte wereldwijde pauze, controleerbaar en mét China, zou hij steunen. Maar de kans daarop noemt hij zelf "zeer klein". Anthropic en de Amerikaanse AI-sector moeten volgens hem dus niet in hun eentje stoppen.
+
+Wat hij in plaats daarvan voorstelt, noemt hij een wereldwijde vertraging. Die moet komen van exportbeperkingen op chips, van harder optreden tegen zogeheten distillatie, waarbij een concurrent een model kopieert door het massaal vragen te stellen, en van betere beveiliging bij de labs. Daarnaast wil hij een paar onderhandelde afspraken, zoals noodlijnen voor incidenten en een verbod op de ergste militaire toepassingen, zoals hulp bij biologische wapens.
+
+Waarom doet dit ertoe? Het laat zien hoe het debat verschuift: van een pauze naar een rem die vooral via chips loopt. En daar komt Nederland in beeld. Een nieuw rapport van Goldman Sachs noemt landen die de AI-race kunnen laten kantelen, en zet Nederland, dankzij ASML, in het rijtje van de chipproducenten, naast Taiwan, Zuid-Korea, Duitsland en Japan. Voorstanders zien in chipcontrole het enige middel dat echt werkt. Critici, en eerder ook Chinese staatsmedia, zien een vertraging die vooral de concurrent moet afremmen, terwijl Amerikaanse labs gewoon doorgaan.
+
+Dan het thema van de dinsdag: modellen en onderzoek. Vandaag: AI-wiskunde, en het verschil tussen een claim en een controle.
+
+OpenAI zette eind vorige week zes manuscripten online, samen vierhonderdvijfenzestig pagina's. Volgens OpenAI heeft een niet bij naam genoemd intern model een beroemd open vraagstuk uit de meetkunde van vierdimensionale vormen weerlegd, het laatste open stuk van het zogeheten Poincaré-vermoeden. Volgens het bedrijf bestaan er oneindig veel vreemde varianten van een vierdimensionale bol. Alleen: het controleprogramma Lean, dat een bewijs stap voor stap natrekt, dekt maar één onderdeel, en dat met een andere redenering dan in de artikelen. Tot nu toe heeft geen enkele topoloog, een specialist in deze meetkunde, de claim publiekelijk bevestigd.
+
+Google DeepMind koos zaterdag een andere aanpak. Het zette bijna achtentwintigduizend bestaande wetenschappelijke artikelen, door AI vertaald naar Lean, openbaar op het ontwikkelaarsplatform GitHub. Soms vond de AI daarbij gaten, zoals een ontbrekende aanname. Maar DeepMind waarschuwt zelf: we verwachten dat er fouten in zitten. Die opmerkingen zijn volgens het lab geen bewijs dat de oorspronkelijke artikelen fout zijn; vaak heeft de AI iets verkeerd vertaald.
+
+Waarom doet dit ertoe? Lean controleert of een bewijs logisch klopt. Maar niet of de stelling die de AI opschreef, ook echt de vraag is die de wiskundigen bedoelden. Een verkeerd vertaalde definitie levert dan een geldig bewijs op van de verkeerde stelling. Voorstanders zien een enorme versnelling van de wiskunde. Sceptici wijzen erop dat menselijke deskundigen het nakijkwerk niet kunnen bijhouden, en dat het knelpunt verschuift van bewijzen naar controleren.
+
+Dan het nieuws van de dag. Het Canadese Cohere bracht Transcribe twee uit, een model dat spraak omzet in tekst, in veertien talen, plus een kleine versie voor gewone apparaten. Iedereen mag ze gratis gebruiken. Volgens Cohere zelf maakt het grote model gemiddeld zo'n vier en een halve fout per honderd Engelse woorden. Het doet ertoe omdat goede spraakherkenning zo zonder cloud kan.
+
+De rechtszitting over de verkoop van de chatgesprekken van Character.AI is volgens juridische nieuwssite Law360 een week uitgesteld. Veertig staten en de privacytoezichthouder in de zaak hadden daarom gevraagd. Het doet ertoe omdat de tijd dringt: Disney kan volgens het bedrijf na drieëntwintig december afzien van zijn deel van de koop.
+
+En op een groot borstkankercongres in San Antonio presenteert het Amerikaanse Caris een model dat uit weefselbeelden en patiëntgegevens voorspelt of vroege borstkanker elders in het lichaam terugkomt. Volgens het bedrijf zelf voorspelt het beter dan een veelgebruikte genentest. Dat is nog niet onafhankelijk getoetst. Het doet ertoe omdat zulke modellen mede kunnen bepalen wie chemotherapie krijgt.
+
+Om in de gaten te houden: of topologen de Poincaré-claim van OpenAI de komende weken overeind laten.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
