@@ -1,0 +1,28 @@
+title: Microsoft wil een AI-rem, verhuurders van rekenkracht wankelen
+summary: Microsoft vraagt het Amerikaanse Congres om een AI-veiligheidswet die gevaarlijke modellen kan tegenhouden, de verwachte investeringen van gespecialiseerde rekenkrachtverhuurders gaan met veertig procent omlaag, en vijf Amerikaanse staten willen Anthropic later in beursindexen.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is woensdag negen december tweeduizend zesentwintig. Vandaag: waarom Microsoft zelf om strengere regels vraagt, en waarom de bedrijven die rekenkracht verhuren het geld voor hun groei steeds moeilijker bij elkaar krijgen.
+
+Eerst het grote plaatje. Opvallend vaak vragen AI-bedrijven tegenwoordig zelf om een rem. Gisteren deed Microsoft er een schep bovenop. President Brad Smith vraagt het Amerikaanse Congres om in de eerste helft van tweeduizend zevenentwintig een brede AI-veiligheidswet aan te nemen, gesteund door beide partijen. Volgens hem glipt AI "buiten onze controle".
+
+Sommige toepassingen moeten wettelijk verboden worden, zoals AI die is gemaakt om versleuteling te kraken, en AI die zichzelf zonder menselijk toezicht steeds slimmer maakt. De overheid moet de sterkste modellen verplicht testen, en volgens Smith uitdrukkelijk de bevoegdheid krijgen om een te gevaarlijk model tegen te houden of uit te stellen. Kleinere modellen, ook vrij downloadbare, wil hij erbuiten houden. En cloudbedrijven moeten weten wie hun klanten zijn, zoals banken dat al moeten, voordat ze iemand toegang geven tot de krachtigste rekenkracht.
+
+Waarom doet dit ertoe? Het debat schuift: niet meer óf er regels komen, maar hoe streng. Voorstanders vinden het verstandig om te handelen vóór een ongeluk, niet erna. Critici merken op dat grote bedrijven baat hebben bij regels die vooral nieuwkomers hinderen, en dat Microsoft zelf een van de grootste spelers in de cloud is, die volgens het voorstel juist een controlerende rol krijgt.
+
+Dan het thema van de woensdag: bedrijven en geld. Vandaag: de zogeheten neoclouds. Dat zijn bedrijven zoals CoreWeave, Nebius en Nscale, die geen eigen AI-modellen maken, maar enorme datacenters vol AI-chips bouwen en die rekenkracht verhuren aan de AI-labs.
+
+Bloomberg Intelligence, de onderzoekstak van Bloomberg, verlaagde deze week zijn verwachting voor hun investeringen. Van tweeduizend zevenentwintig tot en met tweeduizend dertig gaat het nu om ongeveer zevenhonderdvijfenvijftig miljard dollar, veertig procent minder dan eerder voorspeld. Analist Mandeep Singh schrijft dat tot halverwege dit jaar vrijwel alles meezat: snelgroeiende vraag en makkelijk krediet. "Bijna elke gunstige voorwaarde is sindsdien verzwakt." Financiering, vergunningen en lokaal verzet tegen datacenters zitten nu in de weg.
+
+Je ziet het aan de rente. Beleggers vroegen eind november zo'n achttien procent rente op een obligatie van CoreWeave, meer dan het dubbele van een lening die door Meta wordt gesteund. Aandelen van CoreWeave, Nebius en IREN zakten vrijdag meer dan elf procent.
+
+CoreWeave vond maandag wel nieuw geld. Handelshuis Jane Street koopt voor drie miljard dollar aan aandelen, tegen zestig dollar per stuk. Dat is een kwart boven de laatste koers, maar ver onder de honderdnegen dollar die Jane Street in april nog betaalde. Volgens CoreWeave zelf kan het daarmee, samen met een nieuwe lening van vier komma drie miljard, al zijn bestaande contracten tot eind tweeduizend zevenentwintig waarmaken.
+
+Waarom doet dit ertoe? Deze verhuurders zijn de schakel waar het eerst knelt als het geld duurder wordt. Optimisten zeggen dat de vraag naar rekenkracht blijft en dat de sterkste spelers het redden. Sceptici, zoals onderzoeksbureau Gartner, verwachten dat tegen tweeduizend dertig de meeste neoclouds hun zelfstandigheid kwijt zijn.
+
+Dan het nieuws van de dag. Financiële topambtenaren van vijf Amerikaanse staten, onder wie Massachusetts en Illinois, vragen Nasdaq en FTSE Russell om Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, voorlopig niet in hun beursindexen op te nemen. Dat staat gepland voor elf en eenentwintig december. Ze wijzen op de wilde koersschommelingen van SpaceX na een vergelijkbare snelle opname, en op de macht van de oprichters. Het aandeel Anthropic sloot maandag op ruim honderdvijftien dollar, bijna veertig procent boven de uitgifteprijs. Het doet ertoe omdat indexfondsen, ook die van pensioenfondsen, bij opname automatisch moeten kopen.
+
+En Meta bracht zijn AI-agent Muse naar de hele Europese Unie, voor volwassenen. Muse kan namens je mailen, boeken en formulieren invullen, en moet voor elke aankoop om toestemming vragen. De basis is gratis, met betaalde abonnementen voor meer gebruik. Volgens het Franse Next liet de Europese Commissie zich vooraf informeren. Het doet ertoe omdat Europeanen nu zelf moeten afwegen of ze Meta toegang geven tot hun mail en agenda.
+
+Om in de gaten te houden: vanavond onze tijd beslist de Amerikaanse centrale bank over de rente, en duurder geld raakt juist deze verhuurders het hardst.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
