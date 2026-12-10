@@ -1,0 +1,28 @@
+title: Duurder geld, recordvraag naar chips, en AI op de werkvloer
+summary: De Amerikaanse centrale bank verhoogt de rente terwijl chipmaker Broadcom recordcijfers meldt, werknemers gebruiken AI sneller dan hun werkgevers het begeleiden, en Californië wil een rem op AI die zichzelf verbetert.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is donderdag tien december tweeduizend zesentwintig. Vandaag: waarom duurder geld de AI-bouw niet overal afremt, en wat er gebeurt als werknemers AI sneller omarmen dan hun baas.
+
+Eerst het grote plaatje. Gisteren kwamen twee uitkomsten tegelijk binnen die we eerder aankondigden. De Amerikaanse centrale bank verhoogde de rente met een kwart procentpunt, naar vier tot vier en een kwart procent. Het is de tweede verhoging dit jaar, tegen de hardnekkige inflatie. President Trump reageerde boos: de centrale bank zou de economie kapotmaken.
+
+Een paar uur later meldde chipmaker Broadcom zijn kwartaalcijfers. De omzet bijna verdubbelde, naar ruim vijfendertig miljard dollar. De omzet aan AI-chips steeg zelfs met tweehonderdvijfenveertig procent, naar ruim tweeëntwintig miljard. Voor het komende kwartaal verwacht Broadcom zesentwintig miljard aan AI-chips, meer dan analisten dachten. Het aandeel steeg na sluiting van de beurs.
+
+Waarom doet dit ertoe? Het laat zien dat de AI-bouw op twee snelheden draait. De grootste techbedrijven, die zelf geld genoeg hebben, blijven chips kopen. Maar wie moet lenen, zoals de verhuurders van rekenkracht waar we het gisteren over hadden, betaalt nu meer. Optimisten zien in de chipvraag bewijs dat de groei echt is. Sceptici wijzen erop dat bestellingen van vandaag nog geen winst zijn van morgen, en dat een hogere rente de rekensom voor elk nieuw datacenter lastiger maakt.
+
+Dan het thema van de donderdag: AI aan het werk. Vandaag: werknemers rennen vooruit, werkgevers lopen achter.
+
+Adviesbureau Akkodis ondervroeg ruim veertigduizend werknemers en tweeduizend bestuurders wereldwijd. Twee derde van de werknemers gebruikt nu dagelijks AI die teksten of beelden maakt, een jaar eerder was dat eenenveertig procent. Vijfenvijftig procent zegt dat zijn functie erdoor is veranderd. Maar begeleiding en training door werkgevers nemen volgens het onderzoek juist af.
+
+Een Amerikaanse enquête van KPMG laat hetzelfde patroon zien. Veertig procent van de werknemers gebruikt AI elke dag. Tegelijk zegt nog maar vijfenvijftig procent dat zijn leidinggevende uitlegt hoe je AI moet gebruiken; vorig jaar was dat bijna negenenzestig procent. Het optimisme daalt. Het aandeel dat denkt dat automatisering nieuwe kansen voor hun loopbaan oplevert, zakte van bijna drieënzeventig naar zevenenvijftig procent.
+
+En levert al dat gebruik ook meer op? Een gerandomiseerde proef, met een loting dus, geeft een nuchter antwoord. Vierhonderd sociale wetenschappers in Amerika en Canada kregen twee maanden gratis toegang tot de programmeerhulp Claude Code; vijfhonderdzestig anderen niet. De proef werd opgezet door onderzoekers van MIT en Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt. Na zes maanden waren de AI-gebruikers veertien procent meer projecten begonnen. Maar ze hadden niet meer artikelen ingediend. Volgens de deelnemers zat het knelpunt niet in het programmeren, maar in het vinden van data en het schrijven.
+
+Experts verschillen van mening. Voor de een is het een kwestie van tijd: werkwijzen moeten zich aanpassen voordat de opbrengst komt. Voor de ander is het een waarschuwing dat meer gebruik niet automatisch meer productiviteit betekent, zeker als werkgevers mensen er alleen mee laten.
+
+Dan het nieuws van de dag. In Californië is de zogeheten Keeping Human Control of AI Act ingediend, door senator Josh Becker en gesteund door procureur-generaal Rob Bonta. De snelste AI-labs zouden elke maand moeten rapporteren hoeveel rekenkracht naar veiligheid gaat en hoeveel naar betere modellen, gecontroleerd door onafhankelijke beoordelaars. Er komt een plafond voor het deel van de rekenkracht dat naar AI gaat die zijn eigen opvolger bouwt, plus een wachttijd voordat een nieuw model intern zo gebruikt mag worden. Het doet ertoe omdat zelfverbeterende AI zo voor het eerst een wettelijke rem kan krijgen, in de staat waar de meeste labs zitten.
+
+En het Britse AI Security Institute vatte twee jaar onderzoek naar overtuigingskracht samen, met ruim tachtigduizend deelnemers. Een gesprek van tien minuten met een AI-model verdubbelde bijna het aandeel mensen dat een echte petitie tekende, van eenentwintig naar veertig procent. Bij een inzamelingsactie haalde een model ongeveer drie keer zoveel extra geld op als ervaren fondsenwervers. Het instituut benadrukt dat dit laat zien wat AI kán, niet hoe vaak het in het dagelijks leven gebeurt. Het doet ertoe omdat overtuigen ook misleiden kan zijn.
+
+Om in de gaten te houden: of andere chipmakers het sterke beeld van Broadcom bevestigen, nu geld duurder wordt.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
