@@ -1,0 +1,30 @@
+title: Geen ontslag door een algoritme, en chipregels in de defensiewet
+summary: Een uitgelekt Europees wetsvoorstel wil dat alleen mensen werknemers mogen ontslaan, strengere Amerikaanse chipregels belanden in de defensiewet tot woede van China, en Getty Images verliest in hoger beroep van Stability AI.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is vrijdag elf december tweeduizend zesentwintig. Vandaag: hoe Washington zijn chipregels vastlegt in een wet die bijna altijd wordt aangenomen, en waarom Europa wil verbieden dat een computer je ontslaat.
+
+Eerst het grote plaatje. Exportregels voor chips waren tot nu toe vooral een zaak van de Amerikaanse regering, die ze per besluit kan aanscherpen of versoepelen. Dat verandert. Volgens persbureau Bloomberg staan verschillende chipwetten nu in de definitieve versies van de Amerikaanse defensiewet van Huis en Senaat. Die jaarlijkse wet wordt vrijwel altijd aangenomen.
+
+Het gaat om een verbod van minstens achttien maanden op de verkoop van Nvidia's krachtigste chipgeneratie, Blackwell, aan China. Om een plicht om bij te houden waar geëxporteerde AI-chips terechtkomen, tegen smokkel. En om de MATCH Act, die bondgenoten dwingt mee te doen met de beperkingen op chipmachines. Nieuw is dat het eerder voorgestelde verbod op onderhoud van ASML-machines in China is afgezwakt: volgens berichtgeving wordt het een vergunningsplicht. De wet moet nog door beide Kamers en worden ondertekend.
+
+Het Chinese ministerie van Handel zei donderdag dat het "vastberaden tegenmaatregelen" neemt als Amerika doorzet, zonder te zeggen welke.
+
+Waarom doet dit ertoe? Een wet is moeilijker terug te draaien dan een besluit, ook voor een president die liever deals sluit. Voorstanders zien eindelijk een rem die blijft. Critici, ook in Den Haag, vinden dat Washington zo de handelspolitiek van bondgenoten bepaalt, en vrezen dat China juist sneller eigen chips gaat maken.
+
+Dan het thema van de vrijdag: regels en politiek. Vandaag: wie mag beslissen over je baan, mens of software?
+
+Volgens de Brusselse nieuwssite Euronews presenteert de Europese Commissie dinsdag vijftien december een wetsvoorstel met de naam Quality Jobs Act, waarvan de site een concept inzag. De kern: een ontslag, of een besluit met hetzelfde effect, mag niet worden genomen door een systeem voor zogeheten algoritmisch management, maar alleen door een mens. Met algoritmisch management bedoelen we software die het werk van mensen volgt, aanstuurt of beoordeelt.
+
+Dat gold al voor bezorgers die via apps werken. Nu zou het voor vrijwel alle werknemers gaan gelden. Het concept verbiedt ook dat werkgevers met software de emoties van personeel volgen, gevoelige gegevens zoals politieke voorkeur afleiden, of gedrag van individuele werknemers voorspellen. Vakbonden en ondernemingsraden kunnen na herhaalde klachten een controle van zo'n systeem eisen. Blijkt het gebrekkig, dan moet de werkgever het meteen repareren en getroffen werknemers schadeloos stellen. Daarnaast komt er een Europees recht om na werktijd onbereikbaar te zijn, dat nu in dertien lidstaten bestaat.
+
+Waarom doet dit ertoe? Bedrijven zetten steeds vaker AI-agenten in die werk verdelen en prestaties meten. Voorstanders zien een noodzakelijke grens: over iemands bestaan beslist een mens. Werkgevers zullen waarschijnlijk wijzen op extra regels bovenop de Europese AI-verordening. Het blijft een concept. Daarna moeten het Europees Parlement en de lidstaten het eens worden, en elk land moet het in eigen wet omzetten.
+
+Dan het nieuws van de dag. In Engeland verloor fotobureau Getty Images zijn hoger beroep tegen Stability AI, de maker van beeldgenerator Stable Diffusion. Het Hof van Beroep oordeelde unaniem dat de modelgewichten, de getallen waarin een AI-model zijn kennis opslaat, geen kopie bevatten van Getty's foto's, en dus geen inbreukmakende kopie zijn. Het doet ertoe omdat het een van de eerste uitspraken van een hoger gerechtshof is over de vraag of een getraind model zelf auteursrecht schendt. Getty zet zijn zaak in Amerika voort.
+
+Nvidia diende woensdag, net voor de uiterste termijn, alsnog zijn uitgestelde kwartaalverslag in. Daarin staat dat de beurswaakhond, het ministerie van Justitie en het ministerie van Handel onderzoek doen, en dat boetes voor leveringen in Taiwan aanzienlijk kunnen zijn. Topman Jensen Huang krijgt nog één dollar salaris per jaar en geen bonussen tot en met boekjaar tweeduizend achtentwintig. Het doet ertoe omdat beleggers nu zwart op wit zien welke juridische risico's Nvidia loopt.
+
+En de Republikeinse senator Josh Hawley diende een wet in voor een pauze van een jaar op de bouw van grote AI-datacenters, tenzij exploitanten garanderen dat de energierekening van huishoudens niet stijgt. Het doet ertoe omdat verzet tegen datacenters nu ook bij Republikeinen klinkt.
+
+Om in de gaten te houden: dinsdag, als blijkt hoeveel er van het Europese ontslagverbod overblijft in het officiële voorstel.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
