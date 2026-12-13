@@ -1,0 +1,28 @@
+title: Macron wil Europa achter Mistral, en AI-aanvallen leggen loketten plat
+summary: Frankrijks president noemt Mistral AI een Europees publiek goed waar Europa achter moet gaan staan, Amerikaanse staten worstelen met door AI geholpen aanvallen op uitkeringsloketten, en Anthropic komt in de Nasdaq honderd.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is zondag dertien december tweeduizend zesentwintig. Vandaag: waarom de Franse president wil dat heel Europa achter één AI-bedrijf gaat staan, en hoe door AI geholpen aanvallen Amerikaanse overheidsloketten platleggen.
+
+Eerst het grote plaatje. Dat AI hackers sneller maakt, is niet nieuw. Wat deze week verandert, is de schaal waarop gewone overheidsdiensten worden geraakt. In de Amerikaanse staat Maryland riep gouverneur Wes Moore vrijdag de noodtoestand uit en zette hij de Nationale Garde in, na aanvallen die de staat zelf aan AI toeschrijft. Het loket voor werkloosheidsuitkeringen ging offline. Volgens technieksite Mashable hebben zeven staten aanvallen op zulke uitkeringssites bevestigd, en melden tien andere inbraken of tijdelijke sluitingen.
+
+Washington reageert. President Trump tekende volgens persbureau Bloomberg een memorandum dat federale diensten meer AI laat inzetten om hun netwerken te verdedigen, en dat bedrijven verplicht informatie over hacks te delen. Op de beurs stegen aandelen van beveiligingsbedrijven, meldt de Financial Times.
+
+Waarom doet dit ertoe? Uitkeringsloketten zijn precies de systemen waar kwetsbare mensen van afhankelijk zijn, en ze draaien vaak op verouderde software. Experts verschillen over wat hier nieuw is. De een ziet AI die aanvallers een leger aan goedkope hulpjes geeft. De ander wijst erop dat het toeschrijven aan AI vooralsnog een claim van overheden is, en dat dezelfde technieken verdedigers ook sneller maken.
+
+Dan het thema van de zondag: Nederland en Europa. Vandaag: moet Europa al zijn kaarten zetten op één AI-kampioen?
+
+De Franse president Emmanuel Macron vindt van wel. Donderdag, in een toespraak op de Franse militaire academie École de guerre, noemde hij het Franse Mistral AI "onze beste hoop" en "in zekere zin een Europees publiek goed". Als Europa de strijd om de sterkste modellen niet wil verliezen, moet het volgens hem een blok vormen achter dit bedrijf. Europese landen zouden Mistral geld en klanten moeten garanderen, in ruil voor een soevereine samenwerking. Wie achterblijft, krijgt volgens Macron als troostprijs blijvende afhankelijkheid. Steun kwam van Kyriakos Pierrakakis, voorzitter van de Eurogroep van ministers van Financiën: dit is geen Franse maar een Europese kampioen.
+
+Een bedrag of een concreet plan noemde Macron niet. En er zijn kanttekeningen. Op de onafhankelijke ranglijst van Artificial Analysis scoort Mistrals nieuwste grote model nog ver onder de beste Amerikaanse modellen. Mistral draait op Amerikaanse Nvidia-chips, verhuurt rekenkracht aan onder meer Microsoft en biedt ook Chinese modellen aan. Een Franse ondernemer spotte daarom dat Mistral na drie jaar "rekenkracht verkoopt en Chinese modellen host". Mistral zelf noemt het verhuren van rekenkracht gewoon goede zaken.
+
+Voor Nederland is dit geen ver-van-ons-bedshow. ASML leidde vorig jaar nog een grote investeringsronde in Mistral en is een van de grootste aandeelhouders. Voorstanders van Macrons lijn zeggen dat Europa zijn geld moet bundelen, omdat versnippering betekent dat niemand meekomt. Tegenstanders vrezen dat Europees belastinggeld een Frans bedrijf overeind houdt, en dat concurrentie tussen meerdere Europese spelers uiteindelijk betere modellen oplevert.
+
+Dan het nieuws van de dag. Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, wordt per eenentwintig december opgenomen in de Nasdaq honderd, de beursindex van de honderd grootste niet-financiële bedrijven op de Nasdaq. Rekenkrachtverhuurder CoreWeave valt er juist uit. Het doet ertoe omdat indexfondsen nu automatisch aandelen Anthropic moeten kopen, ondanks bezwaren van vijf Amerikaanse staten.
+
+OpenAI haalde volgens The Wall Street Journal de meeste van zijn omzetdoelen voor november niet. Het doel voor de verkoop aan bedrijven werd met tweeënveertig procent gemist. Het doet ertoe omdat OpenAI volgend jaar naar de beurs wil, en beleggers kritisch kijken of de groei standhoudt.
+
+En in Nederland presenteerde staatssecretaris Judith Tielen van Onderwijs deze week met de scholenkoepels een plan voor AI op basis- en middelbare scholen. Uitgangspunt: AI mag het denken en leren van leerlingen nooit overnemen. Er komen AI-hulpmiddelen die speciaal voor het onderwijs worden ontwikkeld, en begin volgend jaar volgen landelijke afspraken. Het doet ertoe omdat een meerderheid van de Tweede Kamer eerder een verbod wilde, en het kabinet nu kiest voor afspraken in plaats van een verbod.
+
+Om in de gaten te houden: of andere Europese regeringen, ook de Nederlandse, deze week reageren op Macrons oproep.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
