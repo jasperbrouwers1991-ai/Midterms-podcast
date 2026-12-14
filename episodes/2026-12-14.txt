@@ -1,0 +1,24 @@
+title: Bang om minder te denken, en een G20 in het teken van AI-aanvallen
+summary: Ruim tweehonderdduizend Claude-gebruikers vrezen uit zichzelf te veel op AI te gaan leunen, we blikken terug op een week van waarschuwingen en duurder geld, en Australië neemt zijn golf aan hacks mee naar de G20.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is maandag veertien december tweeduizend zesentwintig. Vandaag: waarom zoveel AI-gebruikers bang zijn het zelf denken te verleren, wat de afgelopen week ons leerde, en waarom de G20 vandaag over AI-aanvallen praat.
+
+Eerst het grote plaatje. Wie AI veel gebruikt, maakt zich daar steeds vaker zorgen over. Dat blijkt uit een van de grootste interviewonderzoeken ooit naar AI-gebruik. Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, liet een AI-interviewer gesprekken voeren met bijna vierhonderdnegentigduizend gebruikers in honderdtachtig landen. Ruim tweehonderdvijftienduizend van hen begonnen er zelf over, zonder dat het werd gevraagd: ze vrezen te veel op AI te gaan leunen. Van die groep zegt ruim zes op de tien dat ze het al zien gebeuren, bij zichzelf of bij anderen. Een ontwikkelaar uit Japan vatte het samen: zijn tarief ging omhoog, maar de beginnende programmeurs om hem heen verdwenen.
+
+Opvallend: de meest gehoorde wens aan het bedrijf was niet een slimmer model, maar veiligere AI.
+
+Waarom doet dit ertoe? AI belandt in het dagelijks werk sneller dan we kunnen meten wat het met onze vaardigheden doet. Er zijn wel kanttekeningen. Het gaat om gebruikers die zelf kozen om mee te doen, het is onderzoek van een bedrijf naar zijn eigen product, en een AI deelde de antwoorden in. Optimisten zeggen dat we ook rekenmachines en navigatie hebben ingepast zonder dommer te worden. Critici vrezen dat juist starters nooit de vaardigheden opbouwen die ze later nodig hebben om AI te controleren.
+
+Dan het thema van de maandag: het weekoverzicht en de vooruitblik.
+
+Drie lijnen uit vorige week. Eén: de makers zelf trekken aan de bel. Microsoft vroeg om een wet die gevaarlijke modellen kan tegenhouden, en Anthropic en OpenAI meldden allebei dat hun nieuwste modellen lastiger in toom te houden zijn. Twee: geld wordt duurder, en dat raakt niet iedereen gelijk. De rente ging omhoog, chipmakers draaien op volle toeren, maar wie moet lenen om datacenters te bouwen, krijgt het zwaar. Drie: door AI geholpen aanvallen raken nu gewone overheidsloketten, zoals de uitkeringssites in Amerikaanse staten.
+
+Waar letten we deze week op? Vandaag en morgen is de G20, de top van de grootste economieën, in Miami. Premier Rob Jetten is uitgenodigd en wil daar met president Trump praten over de Amerikaanse chipregels die ook ASML raken. Dinsdag presenteert de Europese Commissie haar voorstel over werk en algoritmes, en dan zien we of het verbod op ontslag door software overeind blijft. Het Amerikaanse Huis van Afgevaardigden probeert opnieuw de defensiewet met de chipregels te behandelen. En donderdag moet handelsminister Howard Lutnick openbaar verantwoording afleggen in de Senaat over de chipexport.
+
+Dan het nieuws van de dag. Australië wordt getroffen door een golf aan cyberaanvallen. Volgens persbureau Reuters lag supermarktketen Woolworths vier dagen offline en verloor het aandeel deze week bijna zeven procent. Bij de Australische post kregen hackers toegang tot zo'n vijf miljoen gegevens, en ook bouwmarktketen Bunnings, zorgbedrijven en een grote bank werden geraakt. Premier Anthony Albanese zegt dat de snelle ontwikkeling van AI bijdraagt aan zulke aanvallen, en vraagt om een wereldwijde aanpak. Op de G20 spreekt hij de topmannen van OpenAI, Google en Anthropic: Sam Altman, Sundar Pichai en Dario Amodei. Volgens de Guardian wil hij dat AI-bedrijven een oplossing zijn, en geen versneller. Het doet ertoe omdat AI-aanvallen zo van een technisch probleem een onderwerp voor regeringsleiders worden.
+
+En OpenAI zette zaterdag twaalf nieuwe wiskundige manuscripten online, gemaakt door een nog niet uitgebracht intern model. Daaronder volgens het bedrijf een bewijs van het abc-vermoeden, een beroemd open probleem over de bouwstenen van getallen, en van een uitgebreide versie van de Riemann-hypothese, een van de grootste open vragen over priemgetallen. Volgens OpenAI zelf zijn de resultaten nog niet onafhankelijk gecontroleerd door wiskundigen. Volgens techsite The Decoder noemde wiskundige Abhishek Saha het Riemann-bewijs "een psychedelische droom, bedacht door een bovenmenselijke AI". Het doet ertoe omdat AI-labs elkaar nu met wiskundeclaims beconcurreren, sneller dan wiskundigen ze kunnen nakijken.
+
+Om in de gaten te houden: vannacht onze tijd presenteert Oracle, dat zwaar leent voor AI-datacenters, zijn kwartaalcijfers.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
