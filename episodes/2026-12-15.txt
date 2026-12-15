@@ -1,0 +1,28 @@
+title: AI als speurhond voor nepdata, en de G20 verdeeld over AI-regels
+summary: Software vindt honderden wetenschappelijke artikelen met verzonnen meetgegevens, wereldleiders in Miami waarschuwen voor AI maar willen weinig nieuwe regels, en OpenAI's Riemann-bewijs doorstaat een eerste controle.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is dinsdag vijftien december tweeduizend zesentwintig. Vandaag: hoe AI helpt om verzonnen data in wetenschappelijke artikelen op te sporen, en waarom wereldleiders in Miami wel waarschuwen, maar weinig willen regelen.
+
+Eerst het grote plaatje. Op de top van de G20, de twintig grootste economieën, stond AI gisteren hoog op de agenda. De toon was somber. De Finse president Alexander Stubb waarschuwde voor "een AI-ramp in een of andere vorm" binnen zes maanden, door ontspoorde AI-agenten en steeds sterkere modellen. De Chinese president Xi Jinping riep op om de risico's van nieuwe technologie in te dammen Poetin vroeg via een videoverbinding om strikte controle op militair gebruik. De Britse premier Andy Burnham wil AI de hoofdprioriteit maken als zijn land volgend jaar de G20 voorzit, met een wereldwijd AI-pact als doel.
+
+Gastheer Trump legde de nadruk op iets anders: als eerste de AI-race winnen. Volgens technieksite The Next Web blijft de conceptverklaring voorzichtig over nieuwe regels, in lijn met de Amerikaanse wens van regels per sector en geen nieuwe toezichthouders. Het Witte Huis temperde de verwachtingen van een gezamenlijke verklaring.
+
+Waarom doet dit ertoe? Er groeit wereldwijd overeenstemming dat er grenzen nodig zijn, maar niet over wie ze stelt. Voorstanders van de Amerikaanse lijn zeggen dat strenge regels vooral de concurrentie helpen. Critici vrezen dat de wereld pas afspraken maakt na een groot ongeluk.
+
+Dan het thema van de dinsdag: modellen en onderzoek. Vandaag: AI als speurhond voor verzonnen data in de wetenschap.
+
+Wetenschappers gebruiken vaak een toevalsgenerator, een stukje software dat willekeurige getallen maakt, bijvoorbeeld om een experiment na te bootsen. Zo'n generator start vanaf een beginwaarde, en met dezelfde beginwaarde krijg je altijd precies dezelfde reeks getallen. Dat maakt het mogelijk om terug te rekenen of zogenaamde meetgegevens in werkelijkheid uit zo'n generator komen.
+
+Het onderzoeksbureau Blacklight scande zo ruim een miljoen artikelen en publiceerde vorige week een lijst van vijfhonderd stuks waarin gepresenteerde data overeenkomt met de uitvoer van zo'n generator. Ook in Nature en Nature Communications. Los daarvan bouwde de onafhankelijke onderzoeker Dan Elton een eigen detector, met hulp van de programmeerhulp Claude Code. Anthropic, de maker van Claude, is ook het bedrijf waarmee deze podcast wordt gemaakt. Elton doorzocht ongeveer acht miljoen vrij toegankelijke artikelen en vond vierhonderdnegentien sterke treffers. Een AI-model beoordeelde of de getallen ergens verantwoord werden. Van de vierendertig treffers die Elton zelf nakeek, klopten er drieëndertig.
+
+Er zijn kanttekeningen. Een treffer zegt niets over opzet: soms gaat het om vergeten uitleg bij een simulatie, of om tijdelijke opvulgetallen. En de methode vindt alleen bekende generators, en alleen in artikelen waarvan de ruwe data openbaar zijn. Volgens Blacklight is dit dus een ondergrens.
+
+Waarom doet dit ertoe? AI maakt het makkelijker om geloofwaardige nepdata te maken. Blacklight zegt dat het aandeel verdachte artikelen het afgelopen jaar verdubbelde, al is dat de eigen interpretatie van het bureau. Maar dezelfde technologie maakt ook controle op een schaal mogelijk die voor mensen ondoenlijk is. Optimisten zien een wapenwedloop die de wetenschap kan winnen. Sceptici wijzen erop dat tijdschriften nog nauwelijks reageren: er zijn tot nu toe vrijwel geen artikelen teruggetrokken.
+
+Dan het nieuws van de dag. Het bewijs van OpenAI voor een uitgebreide versie van de Riemann-hypothese doorstond een eerste onafhankelijke controle. Wiskundigen Andrew Sutherland van MIT en Michael Rubinstein van de universiteit van Waterloo lieten het computerbewijs in het controleprogramma Lean opnieuw doorrekenen, zonder fouten. Rubinstein las ook met de hand na of de computerformules de bedoelde wiskundige vraag beschrijven, en concludeerde van wel. Het doet ertoe als eerste echte toets, maar het menselijke nakijken van het manuscript van honderdvijfenveertig pagina's moet nog beginnen.
+
+Oracle, dat zwaar leent voor AI-datacenters, meldde maandag een omzetgroei van achtendertig procent, naar ruim tweeëntwintig miljard dollar. De omzet uit het verhuren van rekenkracht steeg met ruim honderdveertig procent, naar tien miljard. Maar Oracle investeerde bijna eenendertig miljard en hield na investeringen ruim vierentwintig miljard minder over dan het binnenkreeg, voor het zevende kwartaal op rij. Het aandeel steeg na beurstijd ruim drie procent. Het doet ertoe omdat beleggers nu de groei zwaarder laten wegen dan de schuld.
+
+Om in de gaten te houden: vandaag presenteert de Europese Commissie haar voorstel over werk en algoritmes.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
