@@ -1,0 +1,26 @@
+title: Nvidia als bank voor zijn klanten, en een mens boven het algoritme
+summary: De Europese Commissie presenteert haar wet die ontslag door software verbiedt, Nvidia blijkt zelf een grote lening aan Oracle te verstrekken, en een door AI versnelde hackgolf raakt tientallen Amerikaanse overheidsdiensten.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is woensdag zestien december tweeduizend zesentwintig. Vandaag: wat er overblijft van het Europese verbod op ontslag door een algoritme, en waarom chipmaker Nvidia steeds vaker de bank speelt voor zijn eigen klanten.
+
+Eerst het grote plaatje. De Europese Commissie heeft gisteren haar Quality Jobs Act officieel gepresenteerd. Wat staat er echt in?
+
+De kern blijft overeind, maar is preciezer geformuleerd dan in het uitgelekte concept. Volgens verslagen van de tekst mag software een besluit wel voorbereiden, maar moet een mens beslissen over ontslag en over zware straffen, zoals een schorsing, een boete of een degradatie. Een waarschuwing mag nog wel automatisch. Werknemers krijgen recht op uitleg en op herbeoordeling door een mens. Systemen mogen geen hersendata van werknemers verwerken, en controle van iemands identiteit met bijvoorbeeld gezichts- of vingerafdrukherkenning mag alleen als dat nodig is voor gezondheid of veiligheid. Volgens de Commissie werken zo'n achtenveertig miljoen Europeanen onder intensief algoritmisch management. Bezorgers en taxichauffeurs die via apps werken vallen er juist buiten, omdat voor hen al aparte regels gelden.
+
+De reacties lopen uiteen. Werkgeversorganisatie BusinessEurope vreest dat bedrijven die zich keurig aan de regels houden worden geraakt, en wijst op overlap met de AI-verordening en de privacywet. Aan de andere kant noemt de Europese federatie van transportbonden het "een gemiste kans", omdat de bescherming zwakker zou zijn dan voor platformwerkers. Nu moeten het Europees Parlement en de lidstaten het eens worden. Daarna krijgen landen twee jaar om het in eigen wet om te zetten.
+
+Dan het thema van de woensdag: bedrijven en geld. Vandaag: de chipmaker als geldschieter.
+
+Oracle, dat zwaar investeert in AI-datacenters, meldde maandag een leenfaciliteit van vijftien komma zeven miljard dollar om apparatuur te kopen, tegen een vaste rente van vijfenhalf procent en terug te betalen in vijf jaar. Wie het geld leende, zei Oracle niet. Volgens nieuwssite Semafor, geciteerd door persbureau Reuters, is dat Nvidia zelf. Reuters kon dat niet bevestigen. Semafor meldt ook dat Nvidia Amazon bijna een jaar de tijd gaf om voor chips te betalen. En uit Nvidia's eigen kwartaalverslag blijkt dat het bedrijf zich voor tweeëndertig miljard dollar heeft verplicht om rekenkracht af te nemen bij cloudpartners, die daar weer Nvidia-chips voor gebruiken.
+
+Het past in een breder beeld. Volgens berekeningen van zakenbank JPMorgan, waarover verschillende financiële media berichten, is er al meer dan tweehonderddertig miljard dollar geleend met AI-chips als onderpand, vooral dit jaar. JPMorgan verwacht dat de leningen voor chips in tweeduizend eenendertig vier keer zo groot zijn als die voor de gebouwen eromheen. Het probleem: chips moeten na drie tot vijf jaar worden vervangen, veel sneller dan een datacenter.
+
+Waarom doet dit ertoe? Voorstanders zeggen dat leveranciersfinanciering normaal is als banken terughoudend worden: Nvidia kent de waarde van zijn eigen chips het best, en de klanten hebben langlopende contracten. Critici spreken van een rondje geld: Nvidia leent uit, de klant koopt Nvidia-chips, en Nvidia boekt omzet. Zij herinneren aan de internetbubbel rond tweeduizend, toen telecomleveranciers hun klanten geld leenden en na de klap zowel klanten als vorderingen kwijtraakten. Valt de vraag tegen, dan raakt dat Nvidia dubbel.
+
+Dan het nieuws van de dag. Een nieuwe golf hackaanvallen heeft volgens Reuters zo'n tachtig Amerikaanse overheidsdiensten geraakt, onder wie ruimtevaartorganisatie NASA, het ministerie van Energie en het Amerikaanse octrooibureau. Aanvallers maakten misbruik van een zwakke plek in webserversoftware van Microsoft. Volgens de topman van beveiligingsbedrijf SocRadar laat AI aanvallers tot honderd keer sneller werken. Hoe ernstig de inbraken zijn, is onbekend. Het doet ertoe omdat AI-hulpmiddelen de tijd tussen het bekend worden van een lek en grootschalig misbruik ervan sterk verkorten.
+
+En internetbedrijf Cloudflare sloot volgens Bloomberg een contract van zeven jaar en ruim acht komma zes miljard dollar met een niet bij naam genoemd Amerikaans AI-lab. Het gaat niet om de grafische chips waarop AI-modellen draaien, maar om gewone processoren. Topman Matthew Prince zegt dat de klant een sterke groei verwacht van AI-agenten, programma's die zelfstandig taken uitvoeren. Het aandeel steeg na beurstijd tot negen procent. Het doet ertoe omdat de AI-bouw zich zo uitbreidt naar het internetverkeer dat agenten zelf veroorzaken.
+
+Om in de gaten te houden: morgen moet handelsminister Howard Lutnick in de Amerikaanse Senaat verantwoording afleggen over de chipexport.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
