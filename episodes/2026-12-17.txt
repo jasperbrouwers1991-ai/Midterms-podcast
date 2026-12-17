@@ -1,0 +1,26 @@
+title: Google betaalt een miljard om kinderen, en AI nakijken kost moeite
+summary: Google schikt voor een miljard dollar over Gemini voor kinderen onder de dertien, werknemers merken dat het controleren van AI-agenten veel werk is, en Google brengt een afgeschermd hackersmodel uit.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is donderdag zeventien december tweeduizend zesentwintig. Vandaag: waarom Google een miljard dollar betaalt om AI voor kinderen, en waarom het nakijken van AI-agenten op het werk soms meer moeite kost dan het werk zelf.
+
+Eerst het grote plaatje. Toezichthouders beginnen grenzen te trekken rond AI en kinderen, en die grenzen worden duur. Google betaalt een miljard dollar om een zaak van de Amerikaanse consumentenwaakhond FTC te schikken. Volgens een medewerker van de FTC, geciteerd door persbureau Reuters, zette Google zijn chatbot Gemini open voor kinderen onder de dertien zonder eerst toestemming van de ouders te vragen, en verzamelde het in strijd met de wet gegevens van kinderen. Volgens zakenblad Fortune is het de grootste schikking ooit onder de Amerikaanse wet die de privacy van kinderen online beschermt.
+
+Belangrijker dan het bedrag is misschien de uitknop. Scholen over de hele wereld kunnen de komende maanden kiezen voor een versie van Google Zoeken zonder AI-samenvattingen en zonder de chatfunctie. Ouders kunnen hetzelfde doen voor de accounts van hun kinderen, en Gemini helemaal uitzetten.
+
+Waarom doet dit ertoe? Tot nu toe was de lijn in de techwereld: AI zit standaard overal in, wie het niet wil, zoekt het zelf maar uit. Deze schikking keert dat voor kinderen om. Voorstanders van strengere regels zien een precedent voor andere bedrijven. Anderen vinden dat kinderen juist moeten leren omgaan met AI, en dat uitzetten vooral uitstel is.
+
+Dan het thema van de donderdag: AI aan het werk. Vandaag: wat gebeurt er als de AI zelfstandig gaat werken, en de mens de controleur wordt?
+
+Adviesbureau EY ondervroeg deze zomer eenentwintigduizend vijfhonderd werknemers in meer dan zeventig landen. Vijfennegentig procent gebruikt AI op het werk. Het aandeel dat dat dagelijks doet, steeg in twee jaar van drieëntwintig naar achtenzestig procent. Maar slechts vijfendertig procent zag dat de manier van werken er echt op is aangepast. En achtenvijftig procent denkt dat het nakijken van wat AI-agenten doen, meer moeite gaat kosten dan het werk gewoon zelf te doen. Agenten zijn programma's die zelfstandig taken uitvoeren. En het vertrouwen dat de eigen vaardigheden over drie jaar nog nodig zijn, daalde van zesenzeventig naar zeventig procent.
+
+Het Wereld Economisch Forum kijkt verder vooruit. In zijn nieuwe banenrapport, op basis van ruim vijftienhonderd grote werkgevers, verwachten die dat AI tegen tweeduizend tweeëndertig in bijna vier op de vijf functies een rol speelt. Volgens het Forum schept AI ongeveer negentien miljoen banen en verdwijnen er zo'n achttien miljoen. Groeiende beroepen hebben vaker AI als hulp naast de mens, krimpende beroepen vaker AI die het werk van begin tot eind overneemt. En van elke honderd werknemers die moeten bijleren, krijgen er volgens het Forum veertien die kans waarschijnlijk niet.
+
+Waarom doet dit ertoe? De discussie gaat vaak over banen erbij of eraf. Maar deze cijfers laten zien dat het werk zelf verandert: van doen naar controleren. Optimisten zien tijdwinst zodra bedrijven hun werkprocessen aanpassen. Sceptici wijzen erop dat controleren vermoeiend werk is, dat fouten erdoor glippen, en dat werknemers zelf hun bijscholing moeten zoeken. Een kanttekening: het gaat om wat mensen verwachten en rapporteren, niet om gemeten productiviteit.
+
+Dan het nieuws van de dag. Google DeepMind bracht gisteren Gemini Titanium uit, een AI-model dat speciaal is gemaakt voor digitale beveiliging. Het is alleen beschikbaar voor goedgekeurde partners, zoals beveiligingsbedrijven CrowdStrike en Palo Alto Networks, na extra screening. Volgens Google zelf vonden vijf onderzoekers er in achtenveertig uur meer dan honderd onbekende zwakke plekken mee. Het doet ertoe omdat labs hun sterkste hackmodellen nu achter slot en grendel uitbrengen, in de hoop dat verdedigers sneller zijn dan aanvallers.
+
+En Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, praat volgens persbureau Bloomberg met Apollo, Goldman Sachs en Blackstone over de financiering van zo'n zeventien miljard dollar aan Nvidia-chips. Het zou de eerste deal zijn onder een groter financieringsprogramma van Nvidia met banken. Het doet ertoe omdat AI-labs hun rekenkracht steeds vaker met geleend geld betalen, met de chips zelf als onderpand.
+
+Om in de gaten te houden: vandaag moet de Amerikaanse handelsminister Howard Lutnick in de Senaat verantwoording afleggen over de export van AI-chips.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
