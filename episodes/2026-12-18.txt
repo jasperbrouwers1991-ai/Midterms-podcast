@@ -1,0 +1,30 @@
+title: Vier staten slepen AI-labs voor de rechter, Lutnick wijst naar anderen
+summary: Vier Amerikaanse staten eisen via de rechter dat AI-bedrijven stoppen met hun riskantste modellen, handelsminister Lutnick schuift de schuld voor de chipsmokkel door, en de G20 schrijft voortaan over Super Intelligence.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is vrijdag achttien december tweeduizend zesentwintig. Vandaag: waarom vier Amerikaanse staten AI-bedrijven via de rechter willen afremmen, en wat de Amerikaanse handelsminister zei over de smokkel van AI-chips naar China.
+
+Eerst het grote plaatje. Amerika probeert al jaren de beste AI-chips uit China te houden. De vraag is of die muur nog werkt. Gisteren moest handelsminister Howard Lutnick zich daarover verantwoorden in de Senaat.
+
+Volgens omroep CBS stond in een intern bericht van het Amerikaanse ministerie van Buitenlandse Zaken uit juni dat in anderhalf jaar voor minstens een komma twee miljard dollar aan gesmokkelde chips via netwerken rond Taiwan in China belandde. De titel van dat bericht: geen handhaving, geen angst. Lutnicks ministerie claimt juist het strengste handhavingsrecord ooit.
+
+Lutnick noemde zich vooral een uitvoerder. Volgens hem bepalen minister van Financiën Scott Bessent en handelsvertegenwoordiger Jamieson Greer het chipbeleid tegenover China. Hij zei te verwachten dat Alice Huang, de vrouw rond wie de Nvidia-affaire draait, en haar man zeer binnenkort worden aangeklaagd. Minister van Justitie Todd Blanche zei daar niets van te weten. Senatoren van beide partijen waren fel, de Democraat Andy Kim riep hem op af te treden. President Trump vond dat Lutnick zich goed verdedigde.
+
+Waarom doet dit ertoe? Exportregels zijn Amerika's belangrijkste middel in de AI-race met China. Voorstanders van strenge regels zien een systeem dat lekt. Anderen zeggen dat volledig afsluiten China alleen maar dwingt om sneller eigen chips te maken. De bankencommissie wil nu ook Bessent en Greer horen.
+
+Dan het thema van de vrijdag: regels en politiek. Vandaag: kan een rechter doen wat het Congres niet doet?
+
+Vier Amerikaanse staten, Rhode Island, Kentucky, New Mexico en New Hampshire, hebben woensdag negen AI-bedrijven aangeklaagd bij een federale rechtbank in Rhode Island. Het gaat om Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, en om Google, Meta, OpenAI en SpaceX. Daarnaast vier Chinese bedrijven: Alibaba, DeepSeek, Moonshot AI en Z punt ai. De procureurs-generaal, de hoogste juristen van die staten, komen uit beide partijen.
+
+Opvallend: ze zeggen geen nieuwe wetten nodig te hebben. Ze gebruiken oude regels, zoals die tegen nalatigheid en tegen publieke overlast. Het meest nieuwe argument: het bouwen van de sterkste AI-modellen zou een abnormaal gevaarlijke activiteit zijn, zoals werken met explosieven. Wie dat doet, is aansprakelijk voor schade, ook zonder bewezen fout. Als bewijs gebruiken ze de waarschuwingen van de bedrijven zelf. Volgens de aanklacht schatten die de kans op een ramp op tien tot vijfentwintig procent.
+
+De eisen zijn stevig. Geen training en geen uitbreng van nieuwe, risicovolle modellen totdat onafhankelijk is vastgesteld dat ze veilig zijn. Door de rechter goedgekeurde controleurs met toegang als een werknemer. Ongelukken en bijna-ongelukken openbaar melden. En minstens tien procent van de rekenkracht naar veiligheidsonderzoek. Boetes vragen ze niet, en gewone AI-diensten blijven buiten schot.
+
+Anthropic zegt het eens te zijn dat er sterk overheidstoezicht moet komen, maar bestrijdt de claims. OpenAI wijst op strengere testomgevingen. Voorstanders zien een manier om toezicht af te dwingen nu het Congres stilstaat. Critici vrezen dat één rechter dan het tempo bepaalt van een technologie die wereldwijd wordt ontwikkeld, en twijfelen of staten wel mogen klagen over een ramp die nog niet is gebeurd.
+
+Dan het nieuws van de dag. De G20, de top van de twintig grootste economieën, sloot af met een slotverklaring waarin AI Super Intelligence heet, op verzoek van Trump. Volgens persbureau dpa staat er een voetnoot bij: uit respect voor het voorzitterschap, en sommige landen noemen het kunstmatige intelligentie. Volgens zender CNBC ontbreken de oorlog in Oekraïne en klimaatverandering in de tekst. Het doet ertoe omdat de grote landen samen weinig over AI willen afspreken.
+
+En vrijgegeven rechtbankstukken tonen volgens techsite 404 Media dat Meta van plan was miljoenen boeken op te kopen, de ruggen eraf te snijden en ze in te scannen om AI te trainen. Volgens nieuwssite Politico ging het om zo'n twintig miljoen boeken. Of het plan echt is uitgevoerd, is niet bevestigd. Meta noemt de aanpak volgens Politico toegestaan gebruik. Het doet ertoe omdat AI-bedrijven zo zoeken naar de grens van het auteursrecht.
+
+Om in de gaten te houden: of het ministerie van Justitie de aangekondigde aanklacht tegen Alice Huang echt indient.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
