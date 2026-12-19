@@ -1,0 +1,32 @@
+title: AI draait op gas, en Trump belooft Xi meer chips
+summary: Amerikaanse toezichthouders keuren in één week gascentrales en een gasleiding voor AI-datacenters goed, Trump zegt volgens China meer chips te willen leveren, en Brussel beboet TikTok voor zijn verslavende ontwerp.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is zaterdag negentien december tweeduizend zesentwintig. Vandaag: waarom de nieuwe AI-datacenters in Amerika steeds vaker op aardgas draaien, en waarom het Amerikaanse chipbeleid tegenover China twee kanten op wijst.
+
+Eerst het grote plaatje. Washington wil de beste AI-chips uit China houden. Maar deze week kwamen er twee tegengestelde signalen.
+
+Na de G20-top in Miami dineerden president Trump en de Chinese president Xi ruim twee uur samen. Volgens het verslag van het Chinese staatspersbureau Xinhua zei Trump dat Amerika bereid is meer chips naar China te exporteren. Welke chips, staat er niet bij. Volgens persbureau Bloomberg had het Witte Huis zijn eigen verslag nog niet gegeven en reageerde het niet.
+
+Tegelijk liggen de strengere chipregels van het Congres stil. Die zitten in de Amerikaanse defensiewet, en volgens Bloomberg kreeg het Huis van Afgevaardigden die wet deze week voor de tweede keer niet in behandeling.
+
+Waarom doet dit ertoe? Bedrijven als Nvidia, maar ook ASML, weten zo niet waar ze aan toe zijn. Voorstanders van meer handel zeggen dat China beter afhankelijk kan blijven van Amerikaanse chips. Critici zien een president die chips gebruikt als ruilmiddel in een handelsdeal, terwijl het Congres juist strenger wil.
+
+Dan het thema van de zaterdag: maatschappij en veiligheid. Vandaag: energie en klimaat. AI draait in Amerika steeds vaker op gas.
+
+Woensdag keurde de toezichthouder van de Amerikaanse staat Louisiana met vier stemmen tegen één zeven nieuwe gascentrales goed voor twee enorme datacenters van Meta. Samen zo'n vijf komma drie gigawatt, ongeveer het vermogen van vijf grote kernreactoren. Energiebedrijf Entergy bouwt ze voor zestien miljard dollar. Het enige commissielid dat tegenstemde, de Democraat Davante Lewis, vreest dat gewone huishoudens opdraaien voor de kosten als Meta na twintig jaar vertrekt.
+
+Een dag later gaf de federale energietoezichthouder FERC unaniem groen licht voor een gasleiding naar Project Jupiter, het datacenter dat Oracle in New Mexico voor OpenAI bouwt. De staat New Mexico wilde dat de uitstoot van het datacenter werd meegewogen. Voorzitter Laura Swett wees dat af met de woorden: "Die tijd is voorbij".
+
+Het past in een bredere trend. Volgens de milieuorganisatie Environmental Integrity Project steeg het aantal geplande gascentrales voor datacenters sinds april van vierenzeventig naar honderddertig. Als ze allemaal gebouwd worden en volop draaien, stoten ze per jaar meer broeikasgas uit dan heel Duitsland. Dat is een rekenvoorbeeld, geen voorspelling: lang niet alle plannen komen er.
+
+MIT Technology Review wijst op nog een probleem. Datacenters die los van het stroomnet hun eigen stroom maken, gebruiken vaak gasmotoren in plaats van gasturbines. Volgens cijfers van de Amerikaanse milieudienst lekt zo'n motor ruim honderd keer zoveel onverbrand methaan, een sterk broeikasgas.
+
+Waarom doet dit ertoe? Waar het stroomnet vol zit, kiezen AI-bedrijven voor wat het snelst te bouwen is, en dat is gas. Voorstanders zeggen dat dit de enige manier is om de AI-race bij te houden, en dat gas schoner is dan kolen. Critici vrezen dat de energietransitie jaren vertraagt en dat omwonenden de rekening betalen, in vervuiling of op hun energierekening.
+
+Dan het nieuws van de dag. De Europese Commissie heeft TikTok een boete gegeven van een komma eenennegentig miljard euro, de hoogste tot nu toe onder de Europese wet voor digitale diensten. Volgens Brussel maken eindeloos scrollen, automatisch afspelen en sterk gepersonaliseerde feeds, die door algoritmes worden samengesteld, het gebruik dwangmatig, ook bij kinderen. Eurocommissaris Henna Virkkunen: "De app werkt als een gokautomaat". TikTok moet vóór eind mei volgend jaar een plan indienen, met onder meer echte schermpauzes en geen gebruik door minderjarigen 's nachts. TikTok gaat in beroep. Het doet ertoe omdat Europa nu niet alleen de inhoud, maar ook het ontwerp van algoritmes aanpakt.
+
+En in Amerika presenteerden de Democraten in het Huis van Afgevaardigden, die vanaf januari de meerderheid hebben, een AI-handvest met tien principes. Daarin onder meer een verplichte toets voordat de krachtigste modellen worden uitgebracht, bescherming tegen deepfakes, en tegen hogere energierekeningen door datacenters. Het is geen wet, maar een resolutie waarover begin volgend jaar wordt gestemd. Het doet ertoe omdat het laat zien waar het nieuwe Huis zijn AI-wetgeving op gaat richten.
+
+Om in de gaten te houden: of het Witte Huis het Chinese verslag over meer chipexport bevestigt.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
