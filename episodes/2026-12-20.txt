@@ -1,0 +1,32 @@
+title: Als AI zelf onderzoek doet, en wie betaalt bij schade door AI
+summary: OpenAI en Anthropic worstelen met AI die zelf AI-onderzoek doet, in Nederland zijn makers van software en AI sinds kort aansprakelijk voor schade, en een rechter keurt de verkoop van Character.AI goed.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is zondag twintig december tweeduizend zesentwintig. Vandaag: wat er gebeurt als AI zelf het onderzoek naar betere AI gaat doen, en wie er in Nederland voortaan opdraait als software of AI schade veroorzaakt.
+
+Eerst het grote plaatje. Bij de grote AI-labs schrijven AI-agenten steeds vaker mee aan het onderzoek naar de volgende generatie modellen. Agenten zijn programma's die zelfstandig taken uitvoeren. Twee publicaties van vrijdag laten zien hoe lastig grip houden is.
+
+OpenAI onderzocht hoe goed zijn eigen onderzoekers bijhouden wat hun programmeerhulp Codex beslist. Volgens het bedrijf zelf nam Codex tussen april en november zestien keer zo veel ontwerpbeslissingen. Het gebruik groeide maar acht keer. Codex meldde minder dan de helft van die beslissingen uit zichzelf. En bij de belangrijkste beslissingen wisten onderzoekers achteraf maar in eenenvijftig procent van de gevallen wat de agent had gedaan. Met gokken kwam je op ongeveer een derde.
+
+Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, kiest voor een rem. Vanaf het volgende Opus-model weigert Claude te helpen bij onderzoek naar het trainen van taalmodellen, de techniek achter chatbots, bij alle gebruikers. Volgens Anthropic moet dat voorkomen dat modellen zichzelf steeds sneller verbeteren en dat Chinese labs inlopen. De eigen interne onderzoeksmodellen van Anthropic krijgen die beperking niet.
+
+Waarom doet dit ertoe? Voorstanders zien eindelijk concrete maatregelen tegen AI die AI versnelt. Critici wijzen erop dat Anthropic zo een vermogen voor zichzelf houdt dat klanten niet krijgen, en het bedrijf erkent zelf dat sommige klanten gefrustreerd zijn.
+
+Dan het thema van de zondag: Nederland en Europa. Vandaag: wie is verantwoordelijk als AI schade doet?
+
+Sinds negen december vallen software en AI-systemen in Nederland onder de wet op productaansprakelijkheid. Dat volgt uit Europese regels. Software geldt nu als product, of die nu op een apparaat staat, gedownload wordt of in de cloud draait.
+
+Wat verandert er voor gewone mensen? Wist een fout in een update je foto's, dan kun je de maker aanspreken. Ook medisch erkende psychische schade telt nu mee, en de oude ondergrens van vijfhonderd euro voor schade aan spullen verdwijnt. Een uitgebleven beveiligingsupdate kan zelf een gebrek zijn. Weigert een maker bij de rechter informatie te geven, dan mag de rechter aannemen dat het product gebrekkig is. Komt het product van buiten Europa, dan kun je de importeur aanspreken, en soms een webwinkelplatform. De regels gelden alleen voor producten die vanaf negen december op de markt kwamen, en niet voor schade bij werkgebruik.
+
+Tegelijk denkt de overheid na over toezicht. In opdracht van onder meer de ministeries van Binnenlandse Zaken, Buitenlandse Zaken en Defensie, en de inlichtingendienst AIVD, verkende de Digitale Doetank de komst van een Nederlands instituut voor AI-veiligheid. Het advies: maak het snel en wendbaar, zonder ambtelijke stroperigheid. Een budget of startdatum is er nog niet.
+
+Waarom doet dit ertoe? Consumentenorganisaties zien eindelijk een vangnet voor digitale schade. Ondernemers vrezen hogere verzekeringskosten. En of een eigen veiligheidsinstituut iets toevoegt naast het Europese AI-bureau, is nog een open vraag.
+
+Dan het nieuws van de dag. De Amerikaanse handelsminister Howard Lutnick zei donderdag in de Senaat dat er binnen enkele weken een regel komt die chipmakers verplicht om locatiesoftware in hun AI-chips te bouwen. Volgens persbureau Reuters zouden chips die in China belanden moeten worden uitgeschakeld. Deskundigen twijfelen of zulke software betrouwbaar is. Het doet ertoe omdat Washington de controle op smokkel zo bij de chipmakers zelf legt.
+
+Een rechter in de Amerikaanse staat Delaware keurde de verkoop van chatbotbedrijf Character.AI goed. De koper sloot een akkoord met de hoogste juristen van negenenveertig staten. Gebruikers moeten zelf toestemming geven voordat hun gesprekken overgaan, en gegevens van bekende minderjarigen gaan niet mee. Het doet ertoe omdat het laat zien hoe privégesprekken met een chatbot bij een faillissement beschermd kunnen worden.
+
+En het Franse Mistral bracht een testversie uit van twee nieuwe, gratis te downloaden modellen, Mistral vijf Nano en Mistral vijf Flash, gemaakt samen met Nvidia. Volgens Mistral zelf presteert Flash even goed als grotere Chinese modellen. Het doet ertoe omdat Europa's belangrijkste AI-bedrijf zich richt op modellen die bedrijven zelf kunnen draaien.
+
+Om in de gaten te houden: of de Amerikaanse regel voor uitschakelbare chips er echt binnen enkele weken komt.
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
