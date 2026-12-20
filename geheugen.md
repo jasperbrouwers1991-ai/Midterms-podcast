@@ -192,15 +192,10 @@ De podcast ging op 27 oktober 2026 over van de Amerikaanse tussentijdse verkiezi
 - NSA/CISA/ONCD 2 dec: AI-ontdekkingen raken sommige versleuteling, militaire netwerken direct post-quantum, acht bedrijven steunen, deadlines 2030/2031.
 - EU voorlopige DSA-bevinding Meta oplichtingsadvertenties (alleen definitief besluit); Mistral watermerk + C2PA; Discovery Loop 1,2 mld startkapitaal.
 
-## 2026-12-05
-- Thema zaterdag (maatschappij en veiligheid), invalshoek: energie en klimaat, Britse datacenterplannen vs klimaatdoelen (The Guardian/SourceMaterial, 4 dec). Vermeld: podcast gemaakt met Claude.
-- Guardian/SourceMaterial: analyse circa 2.900 Britse datacenters; circa 140 nieuwe gepland; volledig gebouwd 153 TWh per jaar, meer dan helft Britse stroomverbruik 2025; risico langer gas, klimaatdoelen.
-- Kanttekeningen genoemd: niet alle plannen gebouwd (speculatieve netaanvragen), sector wijst op wind/zon-contracten; regering wil meer datacenters (AI-groeigebieden); link Nederlands vol stroomnet. Nog niet genoemd: concrete gascentrales/uitstoot per project, NESO-cijfers, reactie regering.
-- Grote plaatje: WSJ: OpenAI eind november circa 50 mld dollar jaaromzet, vlak t.o.v. twee maanden eerder, bijna 20% onder intern Q4-doel (niet bevestigd door OpenAI); wereldwijde daling AI-aandelen incl. Nvidia; OESO verhoogt groeiverwachting maar waarschuwt voor AI-koersval. Gizmodo: ontwikkelaars willen overtollige gehuurde rekenkracht doorverhuren; TechCrunch: betalen rekenkracht grootste obstakel. Nog niet genoemd: OESO over AI-aanvallen als economisch risico (FT), Bitcoin tweejaarsdieptepunt na versleutelingswaarschuwing, Nvidia vertraagde 10-Q (Semafor).
-- Witte Huis-taskforce (Semafor, 3 dec): niet-bindend akkoord met o.a. OpenAI, Google, Meta, Anthropic, Nvidia, SpaceX; vóór 31 dec interne veiligheidsteams en externe controleurs, eind jan onafhankelijke nalevingscommissies/interne controlestandaarden. Volgende keer alleen uitkomst (zijn controleurs aangewezen) bespreken.
-- DeepSeek (Bloomberg/The Information): overweegt sterkste modellen niet meer open vrij te geven (cyberrisico, drieledig risicokader).
-- DoorDash: datalek met AI-hulp, adressen/contactgegevens klanten VS, Canada, Australië, Nieuw-Zeeland (Bloomberg); omvang niet genoemd.
-- Nog niet behandeld: Anthropic in Nasdaq-100 per 21 dec (Fast Entry); Cognition 3+ mld bij 78 mld; MiniMax M4 op Huawei Ascend; Qwen4-35B-A3B; Google MedGemma 2; Mistral Crash Dynamics (Crashtral); Dumfries House-principes (King Charles, techbedrijven); Bill Gates waarschuwt golf AI-aanvallen banken/ziekenhuizen; Anthropic-onderzoek welzijn circa 2.000 Claude-gebruikers; OpenAI "how we measure alignment" (evaluatiebewustzijn 69,9% Astra 6.2); Tencent/Alibaba/ByteDance budgetten 2027 naar Chinese chips; Amazon AI-speelgoed voorafgoedkeuring onder 14, Californië moratorium; Wiener wil rem op zelfverbetering; Google Chrome-waarschuwing ECDSA P-256 vanaf 15 mrt 2027; ChatGPT Enterprise Californische overheid; Claude Science; ECB Vujčić 0,3-0,4 procentpunt productiviteit; Anthropic investeert in Ode (1,5 mld).
+## 2026-12-05 (samengevat)
+- Thema: Britse datacenterplannen vs klimaatdoelen (Guardian/SourceMaterial: circa 140 nieuwe, 153 TWh, meer dan helft Britse stroom 2025). Vermeld Claude.
+- WSJ: OpenAI circa 50 mld jaaromzet, bijna 20% onder Q4-doel; OESO waarschuwt AI-koersval; doorverhuren gehuurde rekenkracht.
+- Witte Huis-taskforce niet-bindend akkoord (veiligheidsteams/controleurs vóór 31 dec, alleen uitkomst); DeepSeek overweegt sterkste modellen niet open; DoorDash-datalek met AI-hulp.
 
 ## 2026-12-06
 - Thema zondag (Nederland en Europa), invalshoek: CBS-cijfers AI-gebruik NL (3 dec personen, 26 nov bedrijven) plus Paris Tech Creators Summit (2 dec), Europa wil zelf bouwen.
