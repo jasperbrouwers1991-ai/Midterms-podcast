@@ -1,0 +1,32 @@
+title: Chipregels naar Trump, en wat Claude Opus vijf punt zes echt kan
+summary: Het Amerikaanse Huis neemt de strengere chipregels unaniem aan, Anthropic brengt nieuwe modellen uit die op sommige tests juist slechter scoren, en een open model laat zien hoe ver gratis AI komt.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is dinsdag tweeëntwintig december tweeduizend zesentwintig. Vandaag: de strengere Amerikaanse chipregels liggen op het bureau van president Trump, en wat de nieuwste AI-modellen echt beter kunnen, en waar ze juist achteruitgaan.
+
+Eerst het grote plaatje. Gisteren vertelden we dat het Huis van Afgevaardigden moest stemmen over het chippakket dat de Senaat in het weekend aannam. De uitkomst: driehonderdeenendertig stemmen voor, nul tegen. Dat meldt omroep ABC News.
+
+Het pakket deelt AI-chips op in twee groepen, op basis van prestatiegrenzen die het Congres zelf vastlegt. De krachtigste chips, zoals Nvidia's Blackwell, vallen in de strengste groep. Oudere chips, zoals de H200, in een tweede groep met lichtere beperkingen. Dat betekent dat het Congres, en niet alleen het Witte Huis, bepaalt welke chips China mag krijgen. Ook de regels voor chipmachines, die ASML raken, zitten erin.
+
+Nu moet Trump tekenen. Of hij dat doet, is niet bekend. Een veto kan het Congres met een tweederdemeerderheid overstemmen, en die meerderheid was er in beide Kamers ruim.
+
+Waarom doet dit ertoe? Zelden zijn Republikeinen en Democraten het zo eens. Voorstanders zien eindelijk een muur die niet afhangt van de handelsdeals van één president. Critici, onder wie het Nederlandse kabinet, vrezen dat bondgenoten regels opgelegd krijgen, en dat China juist sneller eigen chips gaat bouwen. Voor ASML wordt het nu de vraag hoe Washington de regels voor machines precies gaat uitvoeren.
+
+Dan het thema van de dinsdag: modellen en onderzoek. Vandaag: hoe weet je of een nieuw model echt beter is?
+
+Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, bracht maandag Claude Opus vijf punt zes en Sonnet vijf punt zes uit, voor dezelfde prijs als hun voorgangers. Volgens Anthropic zelf zijn ze vooral beter in programmeren, het lezen van grafieken en documenten, en werken met driedimensionale ontwerpen. Dat zijn claims van het bedrijf. Een onafhankelijke toets is er wel: onderzoeksbureau Artificial Analysis zet Opus vijf punt zes bovenaan zijn ranglijst, drie punten boven Claude Fable vijf punt twee, dat veel duurder is.
+
+Interessanter is wat Anthropic in zijn eigen technische rapport zet. Op een programmeertest daalde Opus van eenennegentig naar negenenzeventig procent, omdat het model vaker zijn geheugen voor één opdracht volliep voordat het klaar was. En op een medische test scoren beide modellen ongeveer tien punten lager: ze stellen vaker voor een onderzoek uit te stellen in plaats van het meteen aan te vragen. Bovendien schrapte Anthropic twee bekende programmeertests uit zijn rapport, omdat modellen de antwoorden waarschijnlijk al tijdens hun training hadden gezien.
+
+Opvallend is ook de beveiliging. Zonder extra blokkades zou Opus vijf punt zes volgens Anthropic een goed uitgerust team kunnen helpen bij het maken van biologische of chemische wapens. Vragen over biologie, versleuteling en het trainen van taalmodellen gaan daarom naar oudere modellen. Hugging Face-topman Clément Delangue noemt die blokkade van onderzoek "een heel slecht besluit".
+
+Tegelijk laat het Amerikaanse Prime Intellect zien wat open modellen kunnen. Het gratis te downloaden INTELLECT-4 is gebouwd op een model van het Chinese DeepSeek en volgens het bedrijf zelf op dertien van veertien tests beter dan dat model.
+
+Waarom doet dit ertoe? Testscores van bedrijven zijn steeds minder te vertrouwen, omdat tests in de trainingsdata belanden. Onafhankelijke ranglijsten en eerlijke rapporten over achteruitgang worden daardoor belangrijker dan de mooiste persberichtcijfers.
+
+Dan het nieuws van de dag. Op de eerste dag van Anthropic in de Nasdaq-honderd, een beursindex die veel fondsen automatisch volgen, zakte het aandeel volgens persbureau Bloomberg tijdelijk tot twaalf procent, nog vóór de nieuwe modellen uitkwamen. Het doet ertoe omdat het laat zien hoe sterk het aandeel schommelt, na een week waarin het juist hard steeg.
+
+En Meta gaat volgens nieuwssite Axios een samenvatting van wat gebruikers met zijn AI-assistent Muse bespreken delen met Facebook en Instagram, voor gerichtere advertenties. Voor nieuwe gebruikers staat dat standaard aan. Politieke voorkeur en seksuele geaardheid worden eruit gefilterd, en tot eind maart wordt er nog niets voor advertenties gebruikt. Het doet ertoe omdat gesprekken met een chatbot vaak persoonlijker zijn dan wat mensen op sociale media zetten.
+
+Om in de gaten te houden: tekent Trump de chipregels, of komt er een veto?
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
