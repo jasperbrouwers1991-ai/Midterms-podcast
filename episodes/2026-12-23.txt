@@ -1,0 +1,32 @@
+title: Nadella over de AI-belasting, en wie de AI-bouw van 2027 betaalt
+summary: Microsoft-topman Satya Nadella verwijt AI-labs dat ze de wereld een permanente beveiligingsrekening bezorgen, beleggers en banken bereiden zich voor op een AI-bouw die steeds meer op leningen draait, en het aandeel Anthropic zakt verder.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is woensdag drieëntwintig december tweeduizend zesentwintig. Vandaag: waarom de topman van Microsoft de AI-labs een rekening voorhoudt, en wie de enorme bouw van datacenters volgend jaar eigenlijk gaat betalen.
+
+Eerst het grote plaatje. Elke nieuwe generatie AI-modellen is beter in het vinden van zwakke plekken in software. Dat helpt verdedigers, maar ook aanvallers. Zondag schreef Microsoft-topman Satya Nadella daar een opvallend bericht over op X.
+
+Volgens persbureau Anadolu zegt Nadella dat enkelingen nu aanvallen kunnen uitvoeren waarvoor vroeger een staat nodig was. De tijd om een lek te dichten krimpt van een week naar minuten. Zijn conclusie: dingen gaan sneller kapot dan ze gerepareerd kunnen worden. Elk nieuw topmodel legt volgens hem een permanente belasting op de wereld, omdat iedereen meer moet uitgeven aan verdediging. Hij wenst dat de labs meer moeite stoppen in verdediging dan in het vinden van lekken.
+
+Hij haalde ook Jamie Dimon aan, de topman van zakenbank JPMorgan. Die zei vorige maand dat AI-beveiliging kopen bij de labs voelt als een brandblusser kopen van de brandstichter. Nadella begrijpt die frustratie, schrijft hij. Zijn voorstel: de gevaarlijkste vermogens beperken, verdedigers eerder toegang geven, en beveiligingshulp aanbieden tegen kostprijs in plaats van met hoge winstmarges.
+
+Waarom doet dit ertoe? Voorstanders vinden dat Nadella hardop zegt wat veel bedrijven voelen: ze betalen voor een probleem dat anderen veroorzaken. Critici wijzen erop dat Microsoft zelf verdient aan AI, ook als investeerder in OpenAI en Anthropic, en een eigen, goedkoper beveiligingsmodel aanprijst.
+
+Dan het thema van de woensdag: bedrijven en geld. Vandaag: wie betaalt de AI-bouw van tweeduizend zevenentwintig?
+
+Volgens analisten van beleggingsonderzoeker Morningstar geven de grootste techbedrijven dit jaar samen zo'n negenhonderd miljard dollar uit aan datacenters en chips, bijna twee keer zoveel als vorig jaar. Volgend jaar verwachten ze een komma twee biljoen. De groei zakt dan naar ongeveer dertig procent.
+
+Waar komt dat geld vandaan? Steeds vaker uit leningen. Volgens persbureau Bloomberg verwacht JPMorgan dat obligaties voor datacenters en AI-chips volgend jaar ruim vijf keer zo groot worden: van drieënveertig naar tweehonderdvijfentwintig miljard dollar. Een obligatie is een lening die beleggers aan een bedrijf verstrekken. Vermogensbeheerder Pimco maakt zich volgens dezelfde berichtgeving zorgen dat honderden miljarden aan aflossingen rond tweeduizend dertig tegelijk vervallen.
+
+Een tweede route: vastgoedbeleggers. Een nieuw datacenterfonds van Blackstone rondde deze week de koop af van driekwart van dertien nieuwe datacentergebouwen van Amazon in Indiana en Mississippi, voor in totaal zo'n vijf miljard dollar. Amazon huurt de gebouwen meteen terug, voor minstens twaalf jaar. Zo haalt Amazon geld op zonder zelf te lenen, en draagt een belegger het gebouw.
+
+Waarom doet dit ertoe? Optimisten zien een volwassen markt, waarin het risico wordt gespreid over beleggers die lange, stabiele huurinkomsten willen. Sceptici zien dat de schulden zich opstapelen buiten de balansen van de techbedrijven, waardoor moeilijker te zien is wie de klap opvangt als de vraag naar AI tegenvalt.
+
+Dan het nieuws van de dag. Het aandeel Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, sloot dinsdag ruim zeven procent lager, op honderdzevenendertig dollar vijfentachtig. In twee dagen raakte het zo'n dertien procent kwijt. Nvidia daalde bijna vijf procent. Beleggers wijzen op de strengere chipregels van het Congres en winstnemingen. Kredietbeoordelaar Standard and Poor's verlaagde ook de kredietwaardigheid van Nvidia één stap, met negatieve vooruitzichten. Het doet ertoe omdat de chipregels nu al op de beurs worden afgerekend, terwijl president Trump ze nog niet heeft getekend.
+
+In Californië staakten vijfentwintigduizend verpleegkundigen van zorgorganisatie Kaiser Permanente twee dagen, tot vanochtend. Hun vakbond wil afspraken over hoe AI in de zorg wordt ingezet, en noemt de systemen ongetest. Kaiser zegt dat AI geen verpleegkundige zorg levert en het klinisch oordeel niet vervangt. Het doet ertoe omdat AI nu inzet wordt van cao-onderhandelingen.
+
+En Meta is aangeklaagd in een groepszaak in Californië. Volgens de aanklacht, gemeld door Bloomberg Law, las Meta's AI-assistent Muse op Android berichten uit de chatapp Signal mee via meldingen op het scherm. Meta zegt dat Muse ingebouwde bescherming heeft en dat gebruikers zelf de controle houden. Het doet ertoe omdat AI-assistenten die je telefoon bedienen nieuwe privacyvragen oproepen.
+
+Om in de gaten te houden: tekent Trump de chipregels, en hoe reageert de beurs daarop?
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
