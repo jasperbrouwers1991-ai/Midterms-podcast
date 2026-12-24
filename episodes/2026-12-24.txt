@@ -1,0 +1,34 @@
+title: Trump twijfelt over de chipmuur, en meer AI levert weinig tijd op
+summary: Trump dreigt met een veto tegen de strengere chipregels terwijl China met tegenmaatregelen schermt, een groot onderzoek in acht landen laat zien dat AI op het werk snel groeit maar de tijdwinst nauwelijks, en Anthropic meldt ruim eenentwintigduizend gedichte softwarelekken.
+---
+Goedemorgen en welkom bij AI Dagelijks. Het is donderdag vierentwintig december tweeduizend zesentwintig. Vandaag: waarom president Trump twijfelt over de chipregels van het Congres, en waarom meer AI op het werk niet vanzelf meer oplevert.
+
+Eerst het grote plaatje. Het chippakket dat het Congres unaniem aannam, ligt nog altijd op het bureau van Trump. En hij laat steeds duidelijker merken dat hij het niet ziet zitten.
+
+Tegenover The Wall Street Journal zei Trump dat de wet "waarschijnlijk een grote handelsoorlog" veroorzaakt, en dat de chipaandelen er flink door kunnen dalen. Hij wil alleen de krachtigste chips, zoals Nvidia's Blackwell, uit China houden. Over de rest zei hij: "Verkoop ze al het andere." Volgens persbureau Bloomberg neigt hij naar een veto. Hij heeft tot één januari om te beslissen.
+
+China voert intussen de druk op. Volgens persbureau Reuters overweegt Peking maatregelen rond zeldzame aardmetalen, grondstoffen die nodig zijn voor onder meer chips en elektronica, als de wet erdoor komt. Hoe ver die zouden gaan, verschilt per bericht.
+
+Tegelijk verlengden Amerika en China woensdag hun handelsbestand met zes maanden, tot tien juli. Daarmee blijven de importheffingen begrensd en blijft China zeldzame aardmetalen leveren.
+
+Waarom doet dit ertoe? Hier botsen twee visies. Trump ziet chips als ruilmiddel in een bredere handelsrelatie. Het Congres wil een vaste muur die niet afhangt van één president. De Democraten, die in januari beide Kamers overnemen, zeggen de wet bij een veto gewoon opnieuw aan te nemen. Voor ASML blijft het dus nog weken onzeker.
+
+Dan het thema van de donderdag: AI aan het werk. Vandaag: meer gebruik, maar niet meer tijdwinst.
+
+Onderzoeksafdeling Indeed Hiring Lab, van de vacaturesite Indeed, liet in acht landen telkens zo'n tachtigduizend mensen ondervragen, in het voorjaar van vorig jaar en van dit jaar. Het aandeel werkenden dat minstens een paar keer per maand AI gebruikt voor het werk, steeg van vierenveertig naar drieënvijftig procent. Dat gebeurde in alle acht landen. Ongeveer de helft van die groei komt doordat meer werkgevers AI actief aanmoedigen.
+
+Maar de opbrengst groeit nauwelijks mee. Het aandeel dat zegt dat AI hen efficiënter maakt, steeg maar van achtenveertig naar vijftig procent. Ruim de helft van de gebruikers zegt onvoldoende training te krijgen. En de verschillen worden groter: hoogopgeleiden en kantoorwerkers lopen verder uit op mensen met praktisch of handwerk. Wel halen ouderen de jongeren deels in.
+
+Opvallend is de zorg. Dertig procent vreest de eigen baan te verliezen, en wie dagelijks AI gebruikt, maakt zich daar juist het meest zorgen over: eenenveertig procent, tegen eenentwintig procent van wie het nooit gebruikt.
+
+Die zorg reikt verder dan de werknemer. De Britse denktank IPPR, die dicht bij de Labourpartij staat, rekende uit dat de Britse overheid in het slechtste geval over tien jaar honderdtien miljard pond per jaar aan belasting misloopt. Dat gebeurt als AI inkomen verschuift van lonen naar bedrijfswinsten, en die winsten grotendeels in het buitenland worden belast. De denktank pleit voor meer belasting op winst en vermogen, of een heffing op AI-gebruik.
+
+Waarom doet dit ertoe? Optimisten zeggen dat de opbrengst vanzelf komt als mensen beter leren werken met AI. Sceptici zien dat bedrijven het gebruik opvoeren zonder het werk zelf anders in te richten, en dat de rekening uiteindelijk bij werknemers en de schatkist kan belanden.
+
+Dan het nieuws van de dag. Anthropic, de maker van Claude, waarmee deze podcast wordt gemaakt, publiceerde de eerste resultaten van zijn scanner die met Claude naar zwakke plekken zoekt in openbare, gratis software. Volgens Anthropic zelf gingen er sinds oktober ruim vijfentachtigduizend meldingen naar bijna zeshonderd projecten, en zijn er ruim eenentwintigduizend gedicht. Dat is een kwart. Het bedrijf erkent dat Claude het repareren nog niet zelfstandig kan, en dat de stroom meldingen vrijwilligers kan overspoelen. Het doet ertoe omdat AI lekken nu sneller vindt dan mensen ze kunnen dichten.
+
+En het Duitse softwarebedrijf SAP neemt het Franse Pigment over, dat AI-software maakt voor bedrijfsplanning en begrotingen. Volgens zakenzender CNBC gaat het om zo'n drie miljard dollar. Het doet ertoe omdat grote softwarebedrijven AI-agenten zo direct in de financiële afdeling willen brengen.
+
+Om in de gaten te houden: tekent Trump de chipregels vóór één januari, of komt het veto?
+
+Dat was het voor vandaag. Morgen om zeven uur staat de volgende aflevering voor je klaar. Tot dan.
